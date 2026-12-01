@@ -137,7 +137,7 @@ items:
     bottle.
   year: 2025
   type: Objects
-  price: 385
+  price: 325
   purchase_url: https://www.jordanlakedesign.com/products/canlis-wine-cradle
   status: for-sale
   partner: Jordan Lake Design
