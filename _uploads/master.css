@@ -5971,7 +5971,6 @@ input[type=submit] {
   width: 100%;
   background: #242421;
   border-radius: 15vw;
-/* margin-top: 30vw; */
   padding-bottom: 8vw;
   transform: translateY(100vh);
   animation: StudioLoad 1000ms ease 2000ms forwards;
@@ -5998,7 +5997,7 @@ input[type=submit] {
   position: absolute;
 /* width: 18.5vw; */
   width: 26vw;
-  margin: 2vw 2vw 0vw 2vw;
+  margin: 2vw 2vw 2vw 2vw;
   z-index: 1;
   border-radius: 10px;
   cursor: pointer;
@@ -6007,7 +6006,7 @@ input[type=submit] {
   .item,
   .item--large {
     width: 100vw;
-    margin: 0;
+    margin: 0 0 10vw 0;
   }
 }
 .item-label {
@@ -6498,7 +6497,7 @@ input[type=submit] {
 }
 @-moz-keyframes StudioLoad {
   from {
-    transform: translateY(100vh);
+    transform: translateY(10vh);
     opacity: 0;
   }
   to {
@@ -6508,7 +6507,7 @@ input[type=submit] {
 }
 @-webkit-keyframes StudioLoad {
   from {
-    transform: translateY(100vh);
+    transform: translateY(10vh);
     opacity: 0;
   }
   to {
@@ -6518,7 +6517,7 @@ input[type=submit] {
 }
 @-o-keyframes StudioLoad {
   from {
-    transform: translateY(100vh);
+    transform: translateY(10vh);
     opacity: 0;
   }
   to {
@@ -6528,7 +6527,7 @@ input[type=submit] {
 }
 @keyframes StudioLoad {
   from {
-    transform: translateY(100vh);
+    transform: translateY(10vh);
     opacity: 0;
   }
   to {
