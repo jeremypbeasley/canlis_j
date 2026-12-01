@@ -108,7 +108,7 @@ items:
   year: 2024
   type: Printed
   price: 15
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url: https://canlisstudio.squarespace.com/shop/p/staff-recommendations-map
   status: for-sale
   partner:
   is_featured: true
@@ -429,7 +429,7 @@ items:
     desc: Kriek-style genius, left in a barrel of locally sourced cherries for a year.
     year: 2025
     price: 30
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6-ybfkl
     status: for-sale
     partner: Holy Mountain Brewing
     photos:
@@ -441,7 +441,7 @@ items:
       barrels.
     year: 2025
     price: 32
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6
     status: for-sale
     partner: Holy Mountain Brewing
     photos:
@@ -453,7 +453,7 @@ items:
       drank when you were younger.
     year: 2025
     price: 28
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6-9pf9x
     status: for-sale
     partner: Son of Man
     photos:
@@ -465,7 +465,7 @@ items:
   year: 2021
   type: Objects
   price: 50
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url: https://canlisstudio.squarespace.com/shop/p/canlis-ant-farm
   status: for-sale
   partner:
   is_featured: true
@@ -515,7 +515,7 @@ items:
     desc: Cabernet Franc, Sans Soufre — WeatherEye Vineyard, Red Mountain, WA — 750ml
     year: 2022
     price: 210
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/kobayashi-x-canlis-cabernet-franc
     status: for-sale
     partner:
     photos:
@@ -570,7 +570,7 @@ items:
     desc: Christopher Alois, Beerenauslese, Burgenland, 350ml ($95) or 1.5L ($350)
     year: 2022
     price: 95-350
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/kracher-x-canlis
     status: for-sale
     partner:
     photos:
@@ -581,7 +581,7 @@ items:
     desc: 750ml
     year: NV
     price: 170
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/brche-fils-x-canlis-champagne-brut-rserve-amitis
     status: for-sale
     partner:
     photos:
@@ -633,8 +633,8 @@ items:
     desc:
     year: 2021
     price: 75
-    purchase_url: https://canlisstudio.squarespace.com/
-    status: for-sale
+    purchase_url:
+    status: sold-out
     partner:
     photos:
     - title:
@@ -644,7 +644,7 @@ items:
     desc:
     year: 2026
     price: 36
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/shirt-l7gcg
     status: for-sale
     partner:
     photos:
@@ -655,7 +655,7 @@ items:
     desc:
     year: 2026
     price: 41
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/trucker-cap
     status: for-sale
     partner:
     photos:
@@ -666,7 +666,7 @@ items:
     desc:
     year: 2026
     price: 32
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/dad-hat
     status: for-sale
     partner:
     photos:
@@ -700,7 +700,7 @@ items:
   year: 2023
   type: Apparel / Accessories
   price: 25
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url: https://canlisstudio.squarespace.com/shop/p/shirt
   status: for-sale
   partner:
   is_featured: false
@@ -856,7 +856,7 @@ items:
   year: 2024
   type: Apparel / Accessories
   price: 34
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url: https://canlisstudio.squarespace.com/shop/p/lebanese-cedar-miir-camp-cup
   status: for-sale
   partner: MiiR
   is_featured: false
@@ -1010,7 +1010,7 @@ items:
     desc:
     year: 2020
     price: 15
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/canlis-community-college-pendant
     status: for-sale
     partner:
     photos:
@@ -1068,7 +1068,7 @@ items:
   year: 2024
   type: Objects
   price: 450
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url: https://canlisstudio.squarespace.com/shop/p/salt-ramekins
   status: sold-out
   partner: Dylan Andersen
   is_featured: true
@@ -1136,7 +1136,7 @@ items:
     desc: Printed on Canvas crewneck T-Shirt. Design by Don Clark for Invisible Creature.
     year: 2024
     price: 25
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/shirt-5ynp5-69jhl
     status: for-sale
     partner:
     photos:
@@ -1151,7 +1151,7 @@ items:
       Creature.
     year: 2024
     price: 45
-    purchase_url: https://canlisstudio.squarespace.com/
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/shirt-5ynp5-69jhl
     status: sold-out
     partner:
     photos:
@@ -1163,7 +1163,7 @@ items:
       on a Canvas crewneck T-shirt.
     year: 2024
     price: 25
-    purchase_url:
+    purchase_url: https://canlisstudio.squarespace.com/shop/p/shirt-5ynp5-glcmt
     status: for-sale
     partner:
     photos:
@@ -1357,7 +1357,7 @@ items:
   year:
   type: Objects
   price:
-  purchase_url: https://canlisstudio.squarespace.com/
+  purchase_url:
   status: sold-out
   partner:
   is_featured: false
