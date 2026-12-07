@@ -9,14 +9,14 @@ disclaimer: A 20% service charge will be added to your final bill. 100% of this 
   charge is retained by Canlis.
 course_1:
 - title: Sablefish
-  desc: chili XO, komatsuna, and shiso
+  desc: chili XO, brassica greens, and dulse
 - title: Porcini
   desc: winter squash, gremolata, and asian pear
 - title: Chowder
   desc: manila clam, geoduck, and kasu
 course_2:
 - title: Halibut
-  desc: wax beans, mushroom, and dashi
+  desc: chanterelle, radish, and dashi
 - title: Cabbage
   desc: leek and koji cream with hazelnut pesto
 - title: Pork
@@ -26,13 +26,13 @@ course_2:
 - title: or
   desc: 
 - title: Dry-Aged Duck
-  desc: "beluga lentil porridge with black truffle,\noffal farce and duck confit caponet,\nduck-fat
+  desc: "beluga lentil porridge with black truffle,\nduck confit caponet,\nduck fat
     roasted carrots, winter citrus, and chicories.\n \n+$55 per person"
 course_3:
 - title: Soufflé
   desc: hazelnut and crème anglaise
 - title: Goat Cheese
-  desc: harvest grapes and carmen pepper jelly
+  desc: blood orange and carmen pepper jelly
 - title: Meyer Lemon
   desc: yogurt, white chocolate, and honey
 - title: Pear

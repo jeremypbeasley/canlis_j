@@ -15,10 +15,9 @@ section1:
     you get a job here.\n\nTo apply, <b>send your resume and cover letter</b> to Andy
     Pelander, our Director of People and Development, at [work@canlis.com](mailto:work@canlis.com).
     And please don't skimp on the letter...\n\nDescribe a bit about who you are and
-    why Canlis may be a good fit. Be specific, and feel free to have fun with it!\n\nRoles
-    we are currently hiring for:<br>\n<b>Service Team</b> – Starting Pay: $24-27/hour
-    plus tips<br>\n\nAll positions include available medical, dental, vision, and
-    life insurance, 401K, PTO, and dining benefits. "
+    why Canlis may be a good fit. Be specific, and feel free to have fun with it!\n\n\nAll
+    positions include available medical, dental, vision, and life insurance, 401K,
+    PTO, and dining benefits. "
 section2:
   title: You Matter
   desc: It might be different here from the last place you worked. Canlis is a place
