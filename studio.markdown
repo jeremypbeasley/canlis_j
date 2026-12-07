@@ -432,7 +432,7 @@ items:
     year: 2025
     price: 30
     purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6-ybfkl
-    status: for-sale
+    status: sold-out
     partner: Holy Mountain Brewing
     photos:
     - title:
@@ -444,7 +444,7 @@ items:
     year: 2025
     price: 32
     purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6
-    status: for-sale
+    status: sold-out
     partner: Holy Mountain Brewing
     photos:
     - title:
@@ -456,7 +456,7 @@ items:
     year: 2025
     price: 28
     purchase_url: https://canlisstudio.squarespace.com/shop/p/booze-mxrg6-9pf9x
-    status: for-sale
+    status: sold-out
     partner: Son of Man
     photos:
     - title:
@@ -518,7 +518,7 @@ items:
     year: 2022
     price: 210
     purchase_url: https://canlisstudio.squarespace.com/shop/p/kobayashi-x-canlis-cabernet-franc
-    status: for-sale
+    status: sold-out
     partner:
     photos:
     - title:
@@ -573,7 +573,7 @@ items:
     year: 2022
     price: 95-350
     purchase_url: https://canlisstudio.squarespace.com/shop/p/kracher-x-canlis
-    status: for-sale
+    status: sold-out
     partner:
     photos:
     - title:
@@ -584,7 +584,7 @@ items:
     year: NV
     price: 170
     purchase_url: https://canlisstudio.squarespace.com/shop/p/brche-fils-x-canlis-champagne-brut-rserve-amitis
-    status: for-sale
+    status: sold-out
     partner:
     photos:
     - title:
