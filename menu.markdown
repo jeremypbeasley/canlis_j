@@ -22,7 +22,7 @@ course_2:
 - title: Pork
   desc: quince, turnip, and rosemary
 - title: Beef
-  desc: kalbi, spring onion, and chickpea miso
+  desc: parmesean flan and cauliflower
 - title: or
   desc: 
 - title: Dry-Aged Duck
@@ -30,7 +30,7 @@ course_2:
     roasted carrots, winter citrus, and chicories.\n \n+$55 per person"
 course_3:
 - title: Soufflé
-  desc: hazelnut and crème anglaise
+  desc: hazelnut and chocolate anglaise
 - title: Goat Cheese
   desc: blood orange and carmen pepper jelly
 - title: Meyer Lemon
