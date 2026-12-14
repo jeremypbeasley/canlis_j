@@ -2220,6 +2220,9 @@ img {
 .GlobalFooter a {
   border: none;
 }
+footer img {
+  max-height: 3em;
+}
 footer a {
   height: 1.5rem;
 }
