@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="430px" height="364px" viewBox="0 0 430 364" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>pdr_exec</title>
+    <defs>
+        <polygon id="path-1" points="-2.84217094e-14 0 339.2964 0 339.2964 325.6979 -2.84217094e-14 325.6979"></polygon>
+    </defs>
+    <g id="pdr_exec" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-8" transform="translate(61.783600, 38.754100)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <g id="Clip-5"></g>
+            <polygon id="Fill-6" fill="#000000" mask="url(#mask-2)" points="308.3944 226.3109 311.3944 226.3109 311.3944 118.0559 308.3944 118.0559"></polygon>
+            <path d="M26.14,154.514 L15.882,156.265 L21.354,190.666 L31.957,188.899 L32.555,192.431 L9.932,204.86 L16.324,246.531 L42.773,252.828 L43.895,259.464 L33.34,261.265 L38.813,295.665 L49.712,293.849 L50.379,297.791 L6.267,297.791 L6.267,154.573 L25.597,151.302 L26.14,154.514 Z M31.707,187.42 L22.598,188.938 L17.596,157.494 L26.39,155.993 L31.707,187.42 Z M42.501,251.221 L17.653,245.305 L11.574,205.67 L32.819,193.996 L42.501,251.221 Z M49.462,292.37 L40.057,293.937 L35.055,262.494 L44.145,260.942 L49.462,292.37 Z M-2.84217094e-14,0 L25.096,148.343 L3.267,152.038 L3.267,300.791 L50.887,300.791 L56.644,300.791 L311.394,300.791 L311.394,265.704 L308.394,265.704 L308.394,297.791 L56.644,297.791 L53.422,297.791 L3.55,3 L308.394,3 L308.394,37.913 L311.394,37.913 L311.394,0 L-2.84217094e-14,0 Z" id="Fill-7" fill="#000000" mask="url(#mask-2)"></path>
+        </g>
+        <g id="Group-24" transform="translate(16.880000, 14.855103)">
+            <text id="Fireplace" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.2625" fill="#1A1919">
+                <tspan x="2.84217094e-14" y="247.7318">F</tspan>
+                <tspan x="5.628" y="247.7318">i</tspan>
+                <tspan x="8.6625" y="247.7318" letter-spacing="-0.1155">r</tspan>
+                <tspan x="12.516" y="247.7318" letter-spacing="-0.168">e</tspan>
+                <tspan x="17.1045" y="247.7318" letter-spacing="-0.378">p</tspan>
+                <tspan x="22.05" y="247.7318">l</tspan>
+                <tspan x="25.0215" y="247.7318" letter-spacing="-0.1155">a</tspan>
+                <tspan x="29.4525" y="247.7318" letter-spacing="0.021">c</tspan>
+                <tspan x="34.125" y="247.7318">e</tspan>
+            </text>
+            <text id="Window" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.315" fill="#1A1919">
+                <tspan x="182.165" y="10">W</tspan>
+                <tspan x="191.7095" y="10">i</tspan>
+                <tspan x="194.744" y="10" letter-spacing="-0.2205">nd</tspan>
+                <tspan x="205.706" y="10" letter-spacing="-0.378">o</tspan>
+                <tspan x="210.578" y="10">w</tspan>
+            </text>
+            <text id="22’---6”" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="9" font-weight="400" fill="#000000">
+                <tspan x="187.9926" y="38.4435854">22’ - 6”</tspan>
+            </text>
+            <text id="18’---3”" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="9" font-weight="400" fill="#000000">
+                <tspan x="212.6526" y="316.258085">18’ - 3”</tspan>
+            </text>
+            <text id="23’---6”" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="9" font-weight="400" fill="#000000">
+                <tspan x="81.1126" y="184.483585">23’ - 6”</tspan>
+            </text>
+            <text id="Main-Entrance" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.147" fill="#1A1919">
+                <tspan x="321.085" y="95.8777">M</tspan>
+                <tspan x="330.5665" y="95.8777">ain </tspan>
+                <tspan x="346.8625" y="95.8777" letter-spacing="-0.1575">E</tspan>
+                <tspan x="353.11" y="95.8777" letter-spacing="-0.273">n</tspan>
+                <tspan x="358.633" y="95.8777">t</tspan>
+                <tspan x="362.2135" y="95.8777" letter-spacing="-0.126">r</tspan>
+                <tspan x="366.046" y="95.8777">a</tspan>
+                <tspan x="370.708" y="95.8777" letter-spacing="-0.2205">n</tspan>
+                <tspan x="376.336" y="95.8777" letter-spacing="0.021">c</tspan>
+                <tspan x="381.0085" y="95.8777">e</tspan>
+            </text>
+            <text id="from-Dining-Room" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.105" fill="#1A1919">
+                <tspan x="311.7347" y="108.4778">f</tspan>
+                <tspan x="315.1157" y="108.4778" letter-spacing="-0.1155">r</tspan>
+                <tspan x="318.9692" y="108.4778" letter-spacing="-0.1575">o</tspan>
+                <tspan x="324.2822" y="108.4778">m Dini</tspan>
+                <tspan x="355.5407" y="108.4778" letter-spacing="-0.2835">n</tspan>
+                <tspan x="361.0427" y="108.4778">g </tspan>
+                <tspan x="368.8547" y="108.4778" letter-spacing="-0.315">R</tspan>
+                <tspan x="375.2597" y="108.4778" letter-spacing="-0.0525">o</tspan>
+                <tspan x="380.7827" y="108.4778" letter-spacing="-0.1575">o</tspan>
+                <tspan x="386.0957" y="108.4778">m</tspan>
+            </text>
+            <text id="Service-Entrance" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.063" fill="#1A1919">
+                <tspan x="316.3548" y="269.1718">S</tspan>
+                <tspan x="322.1403" y="269.1718" letter-spacing="-0.1575">e</tspan>
+                <tspan x="326.7498" y="269.1718">rv</tspan>
+                <tspan x="336.5358" y="269.1718" letter-spacing="-0.1575">i</tspan>
+                <tspan x="339.2553" y="269.1718" letter-spacing="0.021">c</tspan>
+                <tspan x="343.9278" y="269.1718">e </tspan>
+                <tspan x="351.3828" y="269.1718" letter-spacing="-0.15855">E</tspan>
+                <tspan x="357.62925" y="269.1718" letter-spacing="-0.27195">n</tspan>
+                <tspan x="363.1533" y="269.1718">t</tspan>
+                <tspan x="366.7338" y="269.1718" letter-spacing="-0.126">r</tspan>
+                <tspan x="370.5663" y="269.1718">a</tspan>
+                <tspan x="375.2283" y="269.1718" letter-spacing="-0.2205">n</tspan>
+                <tspan x="380.8563" y="269.1718" letter-spacing="0.021">c</tspan>
+                <tspan x="385.5288" y="269.1718">e</tspan>
+            </text>
+            <text id="Window" font-family="GTSectra-Book, GT Sectra" font-size="10.5" font-weight="300" letter-spacing="-0.315" fill="#1A1919">
+                <tspan x="15.265" y="114.8118">W</tspan>
+                <tspan x="24.8095" y="114.8118">i</tspan>
+                <tspan x="27.844" y="114.8118" letter-spacing="-0.2205">nd</tspan>
+                <tspan x="38.806" y="114.8118" letter-spacing="-0.378">o</tspan>
+                <tspan x="43.678" y="114.8118">w</tspan>
+            </text>
+            <line x1="176.08" y1="34.9966975" x2="61.367" y2="34.9966975" id="Stroke-10" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-11" fill="#000000" points="58 34.9966975 61.931 38.6516975 61.931 31.3416975"></polygon>
+            <line x1="205.3182" y1="312.811197" x2="107.2672" y2="312.811197" id="Stroke-12" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-13" fill="#000000" points="103.9 312.811197 107.831 316.466197 107.831 309.156197"></polygon>
+            <line x1="82.64" y1="169.276697" x2="61.459" y2="48.7656975" id="Stroke-14" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-15" fill="#000000" points="60.8759 45.4497975 57.9569 49.9537975 65.1559 48.6887975"></polygon>
+            <line x1="344.6328" y1="34.9966975" x2="229.9198" y2="34.9966975" id="Stroke-16" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-17" fill="#000000" points="348 34.9966975 344.069 31.3416975 344.069 38.6516975"></polygon>
+            <line x1="344.6328" y1="312.811197" x2="250.0018" y2="312.811197" id="Stroke-18" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-19" fill="#000000" points="348 312.811197 344.069 309.156197 344.069 316.466197"></polygon>
+            <line x1="104.7902" y1="295.925497" x2="85.8072" y2="193.053497" id="Stroke-20" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-21" fill="#000000" points="105.4012 299.236697 108.2822 294.707697 101.0942 296.034697"></polygon>
+            <line x1="43.6" y1="248.116797" x2="71.913" y2="248.116797" id="Stroke-22" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-23" fill="#000000" points="75.28 248.116797 71.349 244.461797 71.349 251.771797"></polygon>
+        </g>
+        <g id="Group" transform="translate(196.660000, 148.642288)">
+            <line x1="28.4301" y1="64.9214121" x2="28.4301" y2="17.5234121" id="Stroke-89" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-90" fill="#000000" points="28.4301 69.6525121 30.7321 63.3275121 28.4301 64.9215121 26.1281 63.3275121"></polygon>
+            <path d="M28.4301,12.7925121 L26.1281,19.1175121 C26.1281,19.1175121 28.4301,17.5235121 30.7321,19.1175121 L28.4301,12.7925121 Z" id="Fill-91" fill="#000000"></path>
+            <line x1="4.7311" y1="41.2224121" x2="52.1291" y2="41.2224121" id="Stroke-93" stroke="#000000" stroke-width="0.5"></line>
+            <polygon id="Fill-94" fill="#000000" points="0 41.2224121 6.325 43.5244121 4.731 41.2224121 6.325 38.9204121"></polygon>
+            <path d="M56.86,41.2224121 L50.535,38.9204121 C50.535,38.9204121 52.129,41.2224121 50.535,43.5244121 L56.86,41.2224121 Z" id="Fill-95" fill="#000000"></path>
+            <text id="E" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="9" font-weight="400" fill="#000000">
+                <tspan x="25.832" y="9">E</tspan>
+            </text>
+            <text id="W" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="9" font-weight="400" fill="#000000">
+                <tspan x="24.1821" y="81.0809">W</tspan>
+            </text>
+            <path d="M28.58,56.5625121 C37.052,56.5625121 43.92,49.6945121 43.92,41.2225121 C43.92,32.7505121 37.052,25.8825121 28.58,25.8825121 C20.108,25.8825121 13.24,32.7505121 13.24,41.2225121 C13.24,49.6945121 20.108,56.5625121 28.58,56.5625121 Z" id="Stroke-97" stroke="#000000"></path>
+        </g>
+    </g>
+</svg>
