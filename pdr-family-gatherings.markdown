@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Private Events - Family Gatherings
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/family-gatherings/"
 page_header_parent_url: "/private-events"
@@ -26,9 +26,9 @@ room_desc: 'Families come here to celebrate birthdays, anniversaries, retirement
   together. The occasions themselves may be different, but they all share the same
   desire: to gather the people who matter most in a place that feels worthy of the
   moment.'
-layout: pdr_room
 occasion_brief: Because the best family gatherings are never really about the event
   itself. They’re about creating the rare feeling that, for a few hours, everyone
   made it back to the same table again.
+layout: pdr_room
 ---
 
