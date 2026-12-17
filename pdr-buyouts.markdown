@@ -1,10 +1,10 @@
 ---
-title: Events
+title: Private Events - House Parties
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/buyouts/"
 page_header_parent_url: "/private-events"
 page_header_parent_title: Private Events
-page_header_title: Buyouts
+page_header_title: House Parties
 page_header_headline: Some gatherings just need the whole house.
 photo_feature_content: false
 photo_feature_content_title: 
@@ -30,7 +30,6 @@ packet_link: "/uploads/canlis_privateevents.pdf"
 room_desc: With deep care this historic space, we see it as a canvas for our craziest
   ideas and most memorable dinners. For years, we’ve been transforming our dining
   room, parking lot, roof top, and more into immersive and unforgettable moments.
-layout: pdr_buyouts
 inside_desc: |
   Our inside is composed of three primary spaces: our Dining Room and two private rooms: The Penthouse and The Executive Room.
 
@@ -54,5 +53,6 @@ mid_brief: |
   We’ve thrown some great parties ourselves over the years, and will give your event that same care and attention. A buyout of the restaurant means the sky is the limit. While we may not let you paint the restaurant pink like we did, we would love to help you imagine something that will wow your guests just as much. 
 
   <i>Full buyouts require a 6-month minimum lead time and are approved on a case-by-case basis.</i>
+layout: pdr_buyouts
 ---
 
