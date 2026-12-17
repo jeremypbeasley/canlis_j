@@ -12,8 +12,10 @@ section1:
     tick. We recommend thinking about how working here will help you become more of
     who you want to become, not what you want to become. We recommend taking the advice
     of your mother — whatever it was she said, try to remember — because it may help
-    you get a job here.\n\nTo apply, <b>send your resume and cover letter</b> to Andy
-    Pelander, our Director of People and Development, at [work@canlis.com](mailto:work@canlis.com).
+    you get a job here.\n\nWe don't always have opening on our team, but we <b>are</b>
+    always interested in getting to know people who could be a good fit. So feel free
+    to drop a note anytime.\n\nTo apply, <b>send your resume and cover letter</b>
+    to Andy Pelander, our Director of People and Development, at [work@canlis.com](mailto:work@canlis.com).
     And please don't skimp on the letter...\n\nDescribe a bit about who you are and
     why Canlis may be a good fit. Be specific, and feel free to have fun with it!\n\n\nAll
     positions include available medical, dental, vision, and life insurance, 401K,
