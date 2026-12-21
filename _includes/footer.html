@@ -561,6 +561,79 @@
       window.addEventListener('load', initMuuri, { once: true });
     }
   });
+
+// ART CAROUSEL
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  document.querySelectorAll('.ArtCarousel').forEach(async function (carousel) {
+
+    const track = carousel.querySelector('.ArtCarousel-track');
+    const group = carousel.querySelector('.ArtCarousel-group');
+    const speed = Number(carousel.dataset.speed) || 40;
+
+    const images = Array.from(group.querySelectorAll('img'));
+
+    await Promise.all(
+      images.map(img => img.decode().catch(() => {}))
+    );
+
+    let animation;
+
+    function setup() {
+
+      if (animation) animation.cancel();
+
+      track.querySelectorAll('[data-clone]').forEach(clone => {
+        clone.remove();
+      });
+
+      const width = group.getBoundingClientRect().width;
+
+      if (!width) return;
+
+      const copies = Math.ceil(carousel.clientWidth / width) + 1;
+
+      for (let i = 0; i < copies; i++) {
+
+        const clone = group.cloneNode(true);
+
+        clone.setAttribute('data-clone', '');
+        clone.setAttribute('aria-hidden', 'true');
+
+        track.appendChild(clone);
+
+      }
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+
+      animation = track.animate(
+        [
+          { transform: 'translateX(0)' },
+          { transform: `translateX(-${width}px)` }
+        ],
+        {
+          duration: (width / speed) * 1000,
+          iterations: Infinity,
+          easing: 'linear'
+        }
+      );
+
+    }
+
+    setup();
+
+    const observer = new ResizeObserver(setup);
+
+    observer.observe(carousel);
+    observer.observe(group);
+
+  });
+
+});
+
 </script>
 
 <!-- /STUDIO: FLASHER PRELOADER -->

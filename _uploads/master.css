@@ -1720,6 +1720,29 @@ table {
          url('/uploads/HelveticaNeueMedium_22555.svg#HelveticaNeueMedium_22555') format('svg');
 }
 
+
+
+@font-face {
+    font-family: 'caslonionicrounded-lightitalic-trial';
+    src: url('caslonionicrounded-lightitalic-trial.eot');
+    src: url('caslonionicrounded-lightitalic-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-lightitalic-trial.woff2') format('woff2'),
+         url('caslonionicrounded-lightitalic-trial.woff') format('woff'),
+         url('caslonionicrounded-lightitalic-trial.ttf') format('truetype'),
+         url('caslonionicrounded-lightitalic-trial.svg#CaslonIonicRounded-LightItalic-Trial-Regular') format('svg');
+}
+
+
+@font-face {
+    font-family: 'caslonionicrounded-light-trial';
+    src: url('caslonionicrounded-light-trial.eot');
+    src: url('caslonionicrounded-light-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-light-trial.woff2') format('woff2'),
+         url('caslonionicrounded-light-trial.woff') format('woff'),
+         url('caslonionicrounded-light-trial.ttf') format('truetype'),
+         url('caslonionicrounded-light-trial.svg#CaslonIonicRounded-Light-Trial-Regular') format('svg');
+}
+
 html {
   font-size: 13px;
   font-family: typeface-body, serif;
@@ -1822,7 +1845,7 @@ h6 {
   margin: 0;
   padding: 0;
   font-weight: normal;
-  font-family: "CaslonIonicRoundedTrial-Light", Times, Georgia, serif;
+  font-family: "caslonionicrounded-light-trial", Times, Georgia, serif;
   line-height: 130%;
   position: relative;
   z-index: 80;
@@ -1853,12 +1876,12 @@ li {
   background: none;
 }
 h1 i {
-  font-family: "CaslonIonicRoundedTrial-LightItalic", Times, Georgia, serif;
+  font-family: "caslonionicrounded-lightitalic-trial", Times, Georgia, serif;
 }
 .Display1 {
   font-size: 14vw;
   line-height: 110%;
-  font-family: "CaslonIonicRoundedTrial-Light", Times, Georgia, serif;
+  font-family: "caslonionicrounded-light-trial", Times, Georgia, serif;
 }
 @media (min-width: 62em) {
   .Display1 {
@@ -1867,7 +1890,7 @@ h1 i {
 }
 .Display1 a,
 .Display1 i {
-  font-family: "CaslonIonicRoundedTrial-LightItalic", Times, Georgia, serif;
+  font-family: "caslonionicrounded-lightitalic-trial", Times, Georgia, serif;
   font-style: normal;
 }
 .Display1 a {
@@ -6773,6 +6796,13 @@ input[type=submit] {
   gap: var(--link-spacing);
   margin-top: 2vw;
 }
+.HomeLinks a {
+  transition: transform 200ms ease;
+}
+.HomeLinks a:hover {
+  opacity: 0.7;
+  transform: translateY(-0.2em);
+}
 .HomeImage {
   width: 100%;
 }
@@ -6795,6 +6825,42 @@ input[type=submit] {
   max-width: 20vw;
   margin-top: 1vw;
 }
+.ArtCarousel {
+  position: relative;
+  mix-blend-mode: var(--image-blend, multiply);
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+/* background: white; */
+  padding: 4vw 0 12vw 0;
+}
+.ArtCarousel-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+.ArtCarousel-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-end;
+  height: var(--gallery-height, 100vw);
+}
+.ArtCarousel-group img {
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+  height: var(--image-height, 100%);
+  width: var(--image-width, auto);
+  max-width: none;
+  margin-left: var(--image-left, 0);
+  margin-right: var(--image-right, 0);
+  top: var(--image-top, 0);
+  mix-blend-mode: var(--image-blend, normal);
+  opacity: var(--image-opacity, 1);
+  z-index: var(--image-z-index, auto);
+  object-fit: contain;
+  user-select: none;
+}
 .HomeFeature {
   margin: var(--section-spacing) var(--page-padding);
   padding: var(--feature-padding);
@@ -6805,21 +6871,24 @@ input[type=submit] {
     max-width: 30%;
     z-index: 999;
     position: relative;
+/* margin: 20vw 0; */
   }
 }
 .HomeFeatureImage {
-  position: relative;
-  top: -30vw;
+/* position: relative; */
+/* top: -30vw; */
   rotate: 3deg;
 }
 @media (min-width: 62em) {
   .HomeFeatureImage {
     rotate: 3deg;
-    top: -50vw;
+/* top: -50vw; */
+    margin-top: -50vw;
     margin-left: 25vw;
     z-index: 0;
-    position: relative;
+/* position: relative; */
     max-width: 70%;
+    margin-bottom: 10vw;
   }
 }
 .HomeFeature .HomeText {
@@ -6871,4 +6940,16 @@ input[type=submit] {
     max-width: 50vw;
     margin-top: 2vw;
   }
+}
+.Collage {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+  overflow: hidden;
+}
+.Collage img {
+  position: absolute;
+  display: block;
+  width: auto;
+  max-width: none;
 }

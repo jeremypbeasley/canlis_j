@@ -70,6 +70,15 @@
   margin-top: 2vw;
 }
 
+.HomeLinks a {
+  transition: transform 200ms ease;
+}
+
+.HomeLinks a:hover {
+  opacity: .7;
+  transform: translateY(-.2em);
+}
+
 /* FULL WIDTH IMAGE */
 
 .HomeImage {
@@ -102,6 +111,52 @@
   margin-top: 1vw;
 }
 
+/* ART CAROUSEL */
+
+.ArtCarousel {
+  position: relative;
+  mix-blend-mode: var(--image-blend, multiply);
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  /* background: white; */
+  padding: 4vw 0 12vw 0;
+}
+
+.ArtCarousel-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.ArtCarousel-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-end;
+  height: var(--gallery-height, 100vw);
+}
+
+.ArtCarousel-group img {
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+
+  height: var(--image-height, 100%);
+  width: var(--image-width, auto);
+  max-width: none;
+
+  margin-left: var(--image-left, 0);
+  margin-right: var(--image-right, 0);
+  top: var(--image-top, 0);
+
+  mix-blend-mode: var(--image-blend, normal);
+  opacity: var(--image-opacity, 1);
+  z-index: var(--image-z-index, auto);
+
+  object-fit: contain;
+  user-select: none;
+}
+
 /* FEATURE */
 
 .HomeFeature {
@@ -115,23 +170,26 @@
     max-width: 30%;
     z-index: 999;
     position: relative;
+    /* margin: 20vw 0; */
   }
 }
 
 .HomeFeatureImage {
-  position: relative;
-  top: -30vw;
+  /* position: relative; */
+  /* top: -30vw; */
   rotate: 3deg;
 }
 
 @media laptop {
   .HomeFeatureImage {
     rotate: 3deg;
-    top: -50vw;
+    /* top: -50vw; */
+    margin-top: -50vw;
     margin-left: 25vw;
     z-index: 0;
-    position: relative;
+    /* position: relative; */
     max-width: 70%;
+    margin-bottom: 10vw;
   }
 }
 
@@ -201,4 +259,20 @@
     margin-top: 2vw;
   }
 
+}
+
+/* COLLAGE */
+
+.Collage {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.Collage img {
+  position: absolute;
+  display: block;
+  width: auto;
+  max-width: none;
 }

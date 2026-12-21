@@ -96,3 +96,26 @@
          url('/uploads/HelveticaNeueMedium_22555.ttf') format('truetype'),
          url('/uploads/HelveticaNeueMedium_22555.svg#HelveticaNeueMedium_22555') format('svg');
 }
+
+
+
+@font-face {
+    font-family: 'caslonionicrounded-lightitalic-trial';
+    src: url('caslonionicrounded-lightitalic-trial.eot');
+    src: url('caslonionicrounded-lightitalic-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-lightitalic-trial.woff2') format('woff2'),
+         url('caslonionicrounded-lightitalic-trial.woff') format('woff'),
+         url('caslonionicrounded-lightitalic-trial.ttf') format('truetype'),
+         url('caslonionicrounded-lightitalic-trial.svg#CaslonIonicRounded-LightItalic-Trial-Regular') format('svg');
+}
+
+
+@font-face {
+    font-family: 'caslonionicrounded-light-trial';
+    src: url('caslonionicrounded-light-trial.eot');
+    src: url('caslonionicrounded-light-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-light-trial.woff2') format('woff2'),
+         url('caslonionicrounded-light-trial.woff') format('woff'),
+         url('caslonionicrounded-light-trial.ttf') format('truetype'),
+         url('caslonionicrounded-light-trial.svg#CaslonIonicRounded-Light-Trial-Regular') format('svg');
+}
