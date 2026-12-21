@@ -1,0 +1,144 @@
+{% include head.html %}
+
+
+<div class="Home2 flex">
+
+  {% for section in page.sections %}
+
+    {% case section.type %}
+
+
+      {% when 'start' %}
+
+        <section class="HomeStart flex">
+
+          <div class="HomeText">
+
+            <h1>{{ section.text | escape }}</h1>
+
+          </div>
+
+        </section>
+
+
+      {% when 'image' %}
+
+        <section class="HomeImage">
+          <div class="row">
+            <div class="column col-xs-12 col-md-8 col-md-offset-2">
+              <img src="{{ section.image }}" alt="{{ section.alt | escape }}">
+              {% if section.caption %}
+                <div class="Caption">
+                  {{ section.caption }}
+                </div>
+              {% endif %}
+            </div>
+          </div>
+
+        </section>
+
+      {% when 'image_full' %}
+
+        <section class="HomeImage">
+
+          <img src="{{ section.image }}" alt="{{ section.alt | escape }}">
+
+          {% if section.caption %}
+            <div class="Caption">
+              {{ section.caption }}
+            </div>
+          {% endif %}
+
+        </section>
+
+
+      {% when 'text' %}
+
+        <section class="HomeTextSection HomeAlign--{{ section.align | default: 'left' }}">
+
+          <div class="HomeText"{% if section.width %} style="--text-width: {{ section.width }};"{% endif %}>
+
+            <h1>{{ section.text }}</h1>
+
+            {% if section.links %}
+              <div class="HomeLinks">
+                {% for link in section.links %}
+                  <a class="Caption no-underline" href="{{ link.url }}">
+                    {{ link.title }} &rarr;
+                  </a>
+                {% endfor %}
+              </div>
+            {% endif %}
+
+          </div>
+
+        </section>
+
+
+      {% when 'carousel' %}
+
+        <section class="HomeCarousel">
+
+          <div class="Carousel" data-speed="{{ section.speed | default: 6000 }}">
+
+            {% for item in section.images %}
+
+              <div>
+
+                <img src="{{ item.image }}" alt="{{ item.alt | escape }}">
+
+                {% if item.caption %}
+                  <div class="Caption">
+                    {{ item.caption }}
+                  </div>
+                {% endif %}
+
+              </div>
+
+            {% endfor %}
+
+          </div>
+
+        </section>
+
+
+      {% when 'feature' %}
+
+        <section class="HomeFeature{% if section.theme %} HomeFeature--{{ section.theme }}{% endif %}">
+
+          <div class="HomeFeatureText">
+
+            <h1>{{ section.text }}</h1>
+
+            {% if section.links %}
+              <div class="HomeLinks">
+                {% for link in section.links %}
+                  <a class="Caption no-underline HomeFeature--blue--link " href="{{ link.url }}">
+                    {{ link.title }} &rarr;
+                  </a>
+                {% endfor %}
+              </div>
+            {% endif %}
+
+            {% if section.description %}
+              <div class="HomeDescription">
+                {{ section.description | markdownify }}
+              </div>
+            {% endif %}
+
+          </div>
+
+        </section>
+
+        {% if section.image %}
+          <img class="HomeFeatureImage" src="{{ section.image }}" alt="{{ section.alt | escape }}">
+        {% endif %}
+
+
+    {% endcase %}
+
+  {% endfor %}
+
+</div>
+
+{% include footer.html %}
