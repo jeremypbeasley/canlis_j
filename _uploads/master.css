@@ -6748,7 +6748,7 @@ input[type=submit] {
 .Home2 {
   --section-spacing: 12vw;
   --text-width: 38vw;
-  --page-padding: 5vw;
+  --page-padding: 10vw;
   --feature-padding: 4vw;
   --link-spacing: 2vw;
 }
@@ -6769,12 +6769,13 @@ input[type=submit] {
 }
 .HomeStart {
   min-height: 65vh;
-  align-items: flex-end;
+  align-items: center;
   padding: 0 var(--page-padding);
   box-sizing: border-box;
 }
 .HomeIntro .HomeText {
   padding-bottom: 3vw;
+  text-align: center;
 }
 .HomeTextSection {
   padding: var(--section-spacing) var(--page-padding);
@@ -6876,7 +6877,7 @@ input[type=submit] {
 }
 .HomeFeatureImage {
 /* position: relative; */
-/* top: -30vw; */
+  margin-top: -35vw;
   rotate: 3deg;
 }
 @media (min-width: 62em) {
@@ -6940,16 +6941,4 @@ input[type=submit] {
     max-width: 50vw;
     margin-top: 2vw;
   }
-}
-.Collage {
-  position: relative;
-  width: 100%;
-  isolation: isolate;
-  overflow: hidden;
-}
-.Collage img {
-  position: absolute;
-  display: block;
-  width: auto;
-  max-width: none;
 }
