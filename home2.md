@@ -17,11 +17,10 @@ sections:
 
   - type: start
     text: >
-      Family-owned fine dining,<br>
-      overlooking Seattle, since 1950.
+      Family-owned fine dining, overlooking Seattle, <i>since 1950</i>.
 
   - type: art_carousel
-    desc: "Architecture designed by Roland Terry in 1950 with later contributions by Jim Cutler and George Suyama"
+    desc: "Architecture designed by Roland Terry in 1950 with later contributions by Jim Cutler and George Suyama."
     speed: 40
     height: 60vw
     images:
@@ -96,7 +95,7 @@ sections:
         url: /lounge
 
   - type: art_carousel
-    desc: "This season’s cocktail rotation, by 18-year Canlis barman, Jose Castillo."
+    desc: "This season’s cocktail rotation, by 18-year barman, José Castillo."
     speed: 40
     height: 50vw
     images:

@@ -1852,7 +1852,12 @@ h6 {
   cursor: default;
 }
 h1 {
-  font-size: 2rem;
+  font-size: 7vw;
+}
+@media (min-width: 62em) {
+  h1 {
+    font-size: 1.8vw;
+  }
 }
 ul,
 li {
@@ -2568,7 +2573,7 @@ footer a {
 }
 .site-nav-logo {
   position: absolute;
-  top: 50%;
+  top: 55%;
   left: 50%;
   margin: 0;
   transform: translate(-50%, -50%);
@@ -2624,14 +2629,14 @@ body.home .site-nav-logo {
   position: relative;
   width: 8px;
   height: 8px;
-  margin-top: -6px;
+  margin-top: -2px;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
   transform: rotate(45deg);
   transition: transform 0.18s ease, margin-top 0.18s ease;
 }
 .site-nav-explore[open] .site-nav-caret {
-  margin-top: 2px;
+  margin-top: 5px;
   transform: rotate(225deg);
 }
 .site-nav-dropdown {
@@ -6773,9 +6778,15 @@ input[type=submit] {
   padding: 0 var(--page-padding);
   box-sizing: border-box;
 }
-.HomeIntro .HomeText {
+.HomeStart .HomeText {
   padding-bottom: 3vw;
-  text-align: center;
+/* background: pink; */
+  width: 100%;
+}
+@media (min-width: 62em) {
+  .HomeStart .HomeText {
+    width: 30vw;
+  }
 }
 .HomeTextSection {
   padding: var(--section-spacing) var(--page-padding);
@@ -6786,10 +6797,6 @@ input[type=submit] {
   max-width: 100%;
   text-align: left;
   box-sizing: border-box;
-}
-.HomeText h1,
-.HomeText p {
-  margin: 0 0 1em;
 }
 .HomeLinks {
   display: flex;
@@ -6827,6 +6834,10 @@ input[type=submit] {
   margin-top: 1vw;
 }
 .ArtCarousel {
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
   position: relative;
   mix-blend-mode: var(--image-blend, multiply);
   width: 100%;
@@ -6834,6 +6845,9 @@ input[type=submit] {
   isolation: isolate;
 /* background: white; */
   padding: 4vw 0 12vw 0;
+}
+.ArtCarousel:active {
+  cursor: grabbing;
 }
 .ArtCarousel-track {
   display: flex;
@@ -6844,7 +6858,15 @@ input[type=submit] {
   display: flex;
   flex-shrink: 0;
   align-items: flex-end;
-  height: var(--gallery-height, 100vw);
+  height: calc(var(--gallery-height) * 2.5);
+}
+@media (min-width: 62em) {
+  .ArtCarousel-group {
+    height: var(--gallery-height, 100vw);
+  }
+}
+.ArtCarousel img {
+  -webkit-user-drag: none;
 }
 .ArtCarousel-group img {
   display: block;
@@ -6915,7 +6937,7 @@ input[type=submit] {
   .Home2 {
     --section-spacing: 28vw;
     --text-width: 80vw;
-    --page-padding: 7vw;
+    --page-padding: 4vw;
     --feature-padding: 7vw;
     --link-spacing: 6vw;
   }

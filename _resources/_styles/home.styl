@@ -38,9 +38,16 @@
   box-sizing: border-box;
 }
 
-.HomeIntro .HomeText {
+.HomeStart .HomeText {
   padding-bottom: 3vw;
-  text-align: center;
+  /* background: pink; */
+  width: 100%;
+}
+
+@media laptop {
+  .HomeStart .HomeText {
+    width: 30vw;
+  }
 }
 
 /* TEXT */
@@ -59,7 +66,7 @@
 
 .HomeText h1,
 .HomeText p {
-  margin: 0 0 1em;
+  /* margin: 0 0 1em; */
 }
 
 /* LINKS */
@@ -115,6 +122,10 @@
 /* ART CAROUSEL */
 
 .ArtCarousel {
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
   position: relative;
   mix-blend-mode: var(--image-blend, multiply);
   width: 100%;
@@ -122,6 +133,10 @@
   isolation: isolate;
   /* background: white; */
   padding: 4vw 0 12vw 0;
+}
+
+.ArtCarousel:active {
+  cursor: grabbing;
 }
 
 .ArtCarousel-track {
@@ -134,7 +149,17 @@
   display: flex;
   flex-shrink: 0;
   align-items: flex-end;
-  height: var(--gallery-height, 100vw);
+  height: calc(var(--gallery-height) * 2.5);
+}
+
+@media laptop {
+  .ArtCarousel-group {
+    height: var(--gallery-height, 100vw);
+  }
+}
+
+.ArtCarousel img {
+  -webkit-user-drag: none;
 }
 
 .ArtCarousel-group img {
@@ -226,7 +251,7 @@
   .Home2 {
     --section-spacing: 28vw;
     --text-width: 80vw;
-    --page-padding: 7vw;
+    --page-padding: 4vw;
     --feature-padding: 7vw;
     --link-spacing: 6vw;
   }
