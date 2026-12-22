@@ -70,13 +70,12 @@ faq_sections:
 
 '
   - title: Why do you maintain a dress code?
-    body: 'After writing an entire essay above about change, why not let the dress
-      code go? Believe it or not we still like the old-fashioned-ness of looking good
-      for other people and the way a room feels when everybody is playing along. I’m
-      the kind of guy that wears the same pair of jeans all week, so trust me, it’s
-      not for the love of a suit that we do this. For me it’s a way to show other
-      people they are worth a little effort on my part. I still think it’s cool to
-      show respect–the dress code is just an invitation to join in on the fun.
+    body: 'We still like the old-fashioned-ness of looking good for other people and
+      the way a room feels when everybody is playing along. I’m the kind of guy that
+      wears the same pair of jeans all week, so trust me, it’s not for the love of
+      a suit that we do this. For me it’s a way to show other people they are worth
+      a little effort on my part. I still think it’s cool to show respect–the dress
+      code is just an invitation to join in on the fun.
 
 '
   - title: What if I order wine and don’t like?
