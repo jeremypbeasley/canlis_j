@@ -118,28 +118,28 @@ sections:
 
       - image: /uploads/martini.jpg
         height: 90%
-        right: -1vw
+        right: -4vw
         blend: multiply
 
       - image: /uploads/burns.jpg
         height: 98%
-        right: 0vw
-        blend: normal
+        right: -5vw
+        blend: screen
 
       - image: /uploads/drew.jpg
         height: 95%
         right: -3vw
-        blend: normal
+        blend: screen
 
       - image: /uploads/pine.jpg
         height: 85%
-        right: -1vw
-        blend: normal
+        right: -5vw
+        blend: screen
 
       - image: /uploads/cylinder.jpg
         height: 95%
         right: 0vw
-        blend: normal
+        blend: screen
 
   - type: feature
     theme: blue
