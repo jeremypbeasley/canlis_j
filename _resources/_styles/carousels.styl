@@ -1,0 +1,105 @@
+/* CAROUSEL SETTINGS */
+
+.Carousel {
+  --min-width: 35vw;
+  --max-width: 65vw;
+  --min-height: 48vw;
+  --max-height: 70vw;
+  --image-gap: 3vw;
+  --row-gap: 3vw;
+
+  margin-bottom: var(--row-gap);
+  overflow: hidden;
+}
+
+/* CAROUSEL STRUCTURE */
+
+.Carousel .slick-track {
+  display: flex;
+  align-items: flex-end;
+}
+
+.Carousel .slick-slide {
+  height: auto;
+  flex-shrink: 0;
+  margin-right: var(--image-gap);
+}
+
+.Carousel .slick-list {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.Carousel .slick-list.dragging {
+  cursor: grabbing;
+}
+
+/* IMAGE SIZING */
+
+.Carousel img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(var(--min-width) + (var(--max-width) - var(--min-width)) * var(--w, 0.5));
+  max-height: calc(var(--min-height) + (var(--max-height) - var(--min-height)) * var(--h, 0.5));
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* IMAGE SIZE VARIATION */
+
+.Carousel .slick-slide[data-slick-index="0"] {
+  --w: 0.2;
+  --h: 0.8;
+}
+
+.Carousel .slick-slide[data-slick-index="1"] {
+  --w: 0.9;
+  --h: 0.4;
+}
+
+.Carousel .slick-slide[data-slick-index="2"] {
+  --w: 0.3;
+  --h: 1.0;
+}
+
+.Carousel .slick-slide[data-slick-index="3"] {
+  --w: 0.7;
+  --h: 0.2;
+}
+
+.Carousel .slick-slide[data-slick-index="4"] {
+  --w: 0.1;
+  --h: 0.6;
+}
+
+.Carousel .slick-slide[data-slick-index="5"] {
+  --w: 1.0;
+  --h: 0.9;
+}
+
+.Carousel .slick-slide[data-slick-index="6"] {
+  --w: 0.5;
+  --h: 0.3;
+}
+
+.Carousel .slick-slide[data-slick-index="7"] {
+  --w: 0.0;
+  --h: 0.0;
+}
+
+/* MOBILE SETTINGS */
+
+@media only screen and (max-width: 767px) {
+
+  .Carousel {
+    --min-width: 35vw;
+    --max-width: 75vw;
+    --min-height: 40vw;
+    --max-height: 80vw;
+    --image-gap: 3vw;
+    --row-gap: 4vw;
+  }
+
+}

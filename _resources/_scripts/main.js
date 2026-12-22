@@ -85,3 +85,45 @@ $(document).ready(function() {
   // });
 
 });
+
+/* CAROUSELS */
+
+$(document).ready(function() {
+
+  $('.Carousel').not('.slick-initialized').each(function() {
+
+    var carousel = $(this);
+    var reducedMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+
+    carousel.slick({
+      infinite: true,
+      autoplay: !reducedMotion,
+      autoplaySpeed: 0,
+      speed: reducedMotion ? 0 : Number(carousel.data('speed')) || 6000,
+      cssEase: 'linear',
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      variableWidth: true,
+      adaptiveHeight: false,
+      arrows: false,
+      dots: false,
+      swipe: true,
+      swipeToSlide: true,
+      draggable: true,
+      touchMove: true,
+      touchThreshold: 10,
+      pauseOnHover: false,
+      pauseOnFocus: false,
+      accessibility: true,
+      rows: 0
+    });
+
+    carousel.find('img').on('load', function() {
+      carousel.slick('setPosition');
+    });
+
+  });
+
+});

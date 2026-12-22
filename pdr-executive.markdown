@@ -16,10 +16,10 @@ photo_feature_photo: "/uploads/kevin_exec.jpg"
 photo_grid_1: "/uploads/229EEFB8-AD56-4002-BFE3-FCBF3DA23C0D.JPG"
 photo_grid_2: "/uploads/7A9C119C-A261-48D6-ABBE-9A94D7E42A41.JPG"
 photo_grid_3: "/uploads/D7496004-6F45-4EA3-B886-2B333BCB2A53.JPG"
-photo_grid_4: 
-photo_grid_5: 
-photo_grid_6: 
-photo_grid_7: 
+photo_grid_4:
+photo_grid_5:
+photo_grid_6:
+photo_grid_7:
 photo_grid_8: "/uploads/mingle1.jpg"
 photo_grid_9: "/uploads/exec_window.jpg"
 packet_link: "/uploads/canlis_privateevents.pdf"
@@ -39,7 +39,6 @@ room_details:
   value: 90
 - title: Food and Beverage Minimum
   value: 3500
-floorplan: "/uploads/floor_exec.jpg"
+floorplan: "/uploads/pdr_exec.svg"
 layout: pdr_room
 ---
-

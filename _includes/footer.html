@@ -8,44 +8,43 @@
   <div class="row">
 
     <div class="column col-xs-12 col-md-3 mb5 d-mb0">
-      <div class="Caption mb2 d-mb5">Stay in the loop</div>
+      <div class="Caption mb5">Stay in the loop</div>
       <p>
-        <a href="/mail">Subscribe</a> to our seasonal newsletter:
+        <a href="/mail">Subscribe</a> to our seasonal newsletter,
         a letter from the owner and access
         to upcoming events.
       </p>
     </div>
 
     <div class="column col-xs-12 col-md-3 mb5 d-mb0">
-      <div class="Caption mb2 d-mb5">Before your visit</div>
+      <div class="Caption mb5">Before your visit</div>
       <p>
-        Frequently asked <a href="/questions">questions</a>
-        on dietary restrictions, what to where, children, and cancellations.
+        <a href="/questions">Frequently asked questions</a> on dietary restrictions, what to wear, cancellations and what this place is all about.
+
       </p>
     </div>
 
     <div class="column col-xs-12 col-md-3 mb5 d-mb0">
-      <div class="Caption mb2 d-mb5">Join our team</div>
+      <div class="Caption mb5">Join our team</div>
       <p>
-        We're a big team and always hiring extraordinary people.
+        We're a big team and always hiring extroarding people.
         <a href="/careers">Learn more</a> about us and
         what makes us tick.
       </p>
     </div>
 
     <div class="column col-xs-12 col-md-3">
-      <div class="Caption mb2 d-mb5">Getting in touch</div>
+      <div class="Caption mb5">Get in touch</div>
       <p>
-        <a class="no-underline" href="tel:+12062833313">(206) 283-3313</a><br>
-        <a class="" href="mailto:reservations@canlis.com">reservations@canlis.com</a><br>
+        <a href="tel:+12062833313">(206) 283-3313</a><br>
+        <a href="mailto:hello@canlis.com">hello@canlis.com</a>
+      </p>
+      <p>
+        2576 Aurora Ave N, Seattle,<br>
+        WA 98109<br>
         <a href="https://maps.app.goo.gl/mZ3wEHvjgAq7eY3P7"
            target="_blank"
            rel="noopener noreferrer">Get directions</a>
-      </p>
-      <p>
-        <!-- 2576 Aurora Ave N, Seattle,<br>
-        WA 98109<br> -->
-
       </p>
     </div>
 
@@ -53,22 +52,21 @@
 
   <!-- FOOTER LOGOS -->
 
-  <div class="row middle-xs center-md " style="opacity: 0.5;">
-      <div class="column col-xs-12 col-md-8 ">
+  <div class="row FooterLogos" style="opacity: 0.5;">
+      <div class="column col-xs-12 col-md-8 col-md-offset-2 ">
         <div class="row">
-          <div class="column col-xs-12 col-md-4 ">
-            <a class="no-line mb5 d-mb0" href="https://www.relaischateaux.com/us/restaurant/canlis/">
-              <img
-                   src="/uploads/footerlogo_relais.svg"
+          <div class="column col-xs-12 col-md-4">
+            <a class="no-line" href="https://www.relaischateaux.com/us/restaurant/canlis/">
+              <img src="/uploads/footerlogo_relais.svg"
                    alt="A Relais & Châteaux property"
                   >
             </a>
           </div>
           <div class="column col-xs-12 col-md-4">
-            <a class="no-line mb5 d-mb0" href="https://www.the50.com/discovery/Establishments/US/Seattle/Canlis.html">
+            <a class="no-line" href="https://www.the50.com/discovery/Establishments/US/Seattle/Canlis.html">
               <img src="/uploads/footerlogo_50.svg"
                    alt="The 50"
-              >
+            >
             </a>
           </div>
           <div class="column col-xs-12 col-md-4">
@@ -563,6 +561,185 @@
       window.addEventListener('load', initMuuri, { once: true });
     }
   });
+
+// ART CAROUSEL
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  document.querySelectorAll('.ArtCarousel').forEach(async function (carousel) {
+
+    const track = carousel.querySelector('.ArtCarousel-track');
+    const group = carousel.querySelector('.ArtCarousel-group');
+    const speed = Number(carousel.dataset.speed) || 40;
+
+    const images = Array.from(group.querySelectorAll('img'));
+
+    await Promise.all(
+      images.map(img => img.decode().catch(() => {}))
+    );
+
+    let animation;
+
+    function setup() {
+
+      if (animation) animation.cancel();
+
+      track.querySelectorAll('[data-clone]').forEach(clone => {
+        clone.remove();
+      });
+
+      const width = group.getBoundingClientRect().width;
+
+      if (!width) return;
+
+      const copies = Math.ceil(carousel.clientWidth / width) + 1;
+
+      for (let i = 0; i < copies; i++) {
+
+        const clone = group.cloneNode(true);
+
+        clone.setAttribute('data-clone', '');
+        clone.setAttribute('aria-hidden', 'true');
+
+        track.appendChild(clone);
+
+      }
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+
+      animation = track.animate(
+        [
+          { transform: 'translateX(0)' },
+          { transform: `translateX(-${width}px)` }
+        ],
+        {
+          duration: (width / speed) * 1000,
+          iterations: Infinity,
+          easing: 'linear'
+        }
+      );
+
+    }
+
+    setup();
+
+// MANUAL DRAGGING
+
+let dragging = false;
+let pointerId = null;
+let startX = 0;
+let startTime = 0;
+let lastX = 0;
+let lastMoveTime = 0;
+let velocity = 0;
+let resumeTimer;
+let momentumFrame;
+
+const friction = 0.96;
+const minVelocity = 0.02;
+const maxVelocity = 3;
+const resumeDelay = 2000;
+
+function moveAnimation(time) {
+  if (!animation) return;
+  const duration = Number(animation.effect.getTiming().duration);
+  if (!duration) return;
+  animation.currentTime = ((time % duration) + duration) % duration;
+}
+
+function resumeAnimation() {
+  clearTimeout(resumeTimer);
+  resumeTimer = setTimeout(function () {
+    if (animation && !dragging) animation.play();
+  }, resumeDelay);
+}
+
+carousel.addEventListener('pointerdown', function (e) {
+  if (!animation || !e.isPrimary || e.button !== 0) return;
+
+  clearTimeout(resumeTimer);
+  cancelAnimationFrame(momentumFrame);
+
+  dragging = true;
+  pointerId = e.pointerId;
+  animation.pause();
+
+  startX = e.clientX;
+  startTime = Number(animation.currentTime) || 0;
+  lastX = e.clientX;
+  lastMoveTime = performance.now();
+  velocity = 0;
+
+  carousel.setPointerCapture(e.pointerId);
+});
+
+carousel.addEventListener('pointermove', function (e) {
+  if (!dragging || !animation || e.pointerId !== pointerId) return;
+
+  const now = performance.now();
+  const delta = e.clientX - startX;
+  const elapsed = Math.max(now - lastMoveTime, 1);
+  const instantVelocity = (e.clientX - lastX) / elapsed;
+
+  velocity = velocity * 0.3 + instantVelocity * 0.7;
+  velocity = Math.max(-maxVelocity, Math.min(maxVelocity, velocity));
+
+  moveAnimation(startTime - (delta / speed) * 1000);
+
+  lastX = e.clientX;
+  lastMoveTime = now;
+});
+
+function stopDragging(e) {
+  if (!dragging || e.pointerId !== pointerId) return;
+
+  dragging = false;
+  pointerId = null;
+
+  if (e.type === 'pointercancel' || performance.now() - lastMoveTime > 100) {
+    velocity = 0;
+  }
+
+  let previousTime = performance.now();
+
+  function momentum(now) {
+    if (dragging || !animation) return;
+
+    const dt = Math.min(now - previousTime, 50);
+    previousTime = now;
+    velocity *= Math.pow(friction, dt / 16.67);
+
+    if (Math.abs(velocity) < minVelocity) {
+      velocity = 0;
+      resumeAnimation();
+      return;
+    }
+
+    const currentTime = Number(animation.currentTime) || 0;
+    moveAnimation(currentTime - (velocity * dt / speed) * 1000);
+    momentumFrame = requestAnimationFrame(momentum);
+  }
+
+  momentumFrame = requestAnimationFrame(momentum);
+}
+
+carousel.addEventListener('pointerup', stopDragging);
+carousel.addEventListener('pointercancel', stopDragging);
+carousel.addEventListener('lostpointercapture', stopDragging);
+
+// RESIZE
+
+const observer = new ResizeObserver(setup);
+
+observer.observe(carousel);
+observer.observe(group);
+
+  });
+
+});
+
 </script>
 
 <!-- /STUDIO: FLASHER PRELOADER -->
