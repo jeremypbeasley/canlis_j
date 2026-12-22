@@ -1884,13 +1884,13 @@ h1 i {
   font-family: "caslonionicrounded-lightitalic-trial", Times, Georgia, serif;
 }
 .Display1 {
-  font-size: 14vw;
+  font-size: 7vw;
   line-height: 110%;
   font-family: "caslonionicrounded-light-trial", Times, Georgia, serif;
 }
 @media (min-width: 62em) {
   .Display1 {
-    font-size: 5vw;
+    font-size: 1.8vw;
   }
 }
 .Display1 a,
@@ -6782,10 +6782,12 @@ input[type=submit] {
   padding-bottom: 3vw;
 /* background: pink; */
   width: 100%;
+  margin-bottom: -35vw;
 }
 @media (min-width: 62em) {
   .HomeStart .HomeText {
     width: 30vw;
+    margin-bottom: -15vw;
   }
 }
 .HomeTextSection {

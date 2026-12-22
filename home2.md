@@ -1,5 +1,5 @@
 ---
-title: Seattle’s family-owned fine dining since 1950
+title: Canlis — Family-owned fine dining, overlooking Seattle, since 1950.
 is_alert_shown: false
 intro_video: "/uploads/bgvideo.mp4"
 intro_video_aria_label: Drone video, slowly approaching Canlis peeking over Lake Union
@@ -9,8 +9,7 @@ alert_link_url: https://www.exploretock.com/canlis/
 alert_color: "#F0AA48"
 og_title: Canlis Restaurant
 og_photo: "/uploads/kevin1-db615c.jpg"
-og_desc: Seattle's landmark fine-dining destination for 70 years and recent home to
-  multi-disciplinary pandemic pivots designed to serve our city.
+og_desc: Family-owned fine dining, overlooking Seattle, since 1950.
 layout: home2
 
 sections:
