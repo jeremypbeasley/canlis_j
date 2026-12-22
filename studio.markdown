@@ -1069,9 +1069,9 @@ items:
     each is pressed into a bowl shape with around 50,000 lbs of hydraulic pressure.
   year: 2024
   type: Objects
-  price: 450
+  price: 425
   purchase_url: https://canlisstudio.squarespace.com/shop/p/salt-ramekins
-  status: sold-out
+  status: for-sale
   partner: Dylan Andersen
   is_featured: true
   is_visible: true

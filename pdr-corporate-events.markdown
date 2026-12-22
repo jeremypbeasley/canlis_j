@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Private Events - Corporate Events
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/corporate-events/"
 page_header_parent_url: "/private-events"
@@ -23,10 +23,10 @@ packet_link: "/uploads/canlis_privateevents.pdf"
 room_desc: Corporate events at Canlis are designed for the kinds of evenings where
   relationships deepen, partnerships begin, and important conversations deserve more
   than a private conference room.
-layout: pdr_room
 occasion_brief: Clients, investors, leadership teams, and creative partners gather
   here because the setting changes the tone of the night. The city glowing below.
   A beautifully set table. Service that feels attentive without interruption. An atmosphere
   that allows people to settle in, speak openly, and actually enjoy being together.
+layout: pdr_room
 ---
 

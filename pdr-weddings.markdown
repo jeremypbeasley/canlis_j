@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Private Events - Weddings
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/weddings/"
 page_header_parent_url: "/private-events"
@@ -24,7 +24,6 @@ packet_link: "/uploads/canlis_privateevents.pdf"
 room_desc: 'Weddings at Canlis feel expansive and intimate at the same time: the whole
   city glowing below, the people you love gathered close, and the future opening up
   in front of you.'
-layout: pdr_room
 occasion_brief: Canlis isn’t just a beautiful place to get married. It’s a place that
   understands how to host one of the most important moments of your life.
 occasion_details_title: Planning your big day
@@ -77,5 +76,6 @@ occasion_details:
     on the space availability the night of.
 
 '
+layout: pdr_room
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Private Events - The Penthouse
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/the-penthouse/"
 page_header_parent_url: "/private-events"

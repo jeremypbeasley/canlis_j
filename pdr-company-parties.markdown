@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Private Events - Company Parties
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/company-parties/"
 page_header_parent_url: "/private-events"
@@ -25,9 +25,9 @@ room_desc: Teams come here to celebrate milestones, thank the people behind the 
   feels meaningful. There’s something powerful about gathering around a table instead
   of a conference room — about slowing down long enough to recognize what you’ve built
   together.
-layout: pdr_room
 occasion_brief: A toast after a record year. A retirement dinner for someone who helped
   build the company. A holiday party where people stay long after dessert because
   no one wants the evening to end.
+layout: pdr_room
 ---
 
