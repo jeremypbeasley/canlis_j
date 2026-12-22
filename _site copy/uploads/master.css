@@ -1720,6 +1720,29 @@ table {
          url('/uploads/HelveticaNeueMedium_22555.svg#HelveticaNeueMedium_22555') format('svg');
 }
 
+
+
+@font-face {
+    font-family: 'caslonionicrounded-lightitalic-trial';
+    src: url('caslonionicrounded-lightitalic-trial.eot');
+    src: url('caslonionicrounded-lightitalic-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-lightitalic-trial.woff2') format('woff2'),
+         url('caslonionicrounded-lightitalic-trial.woff') format('woff'),
+         url('caslonionicrounded-lightitalic-trial.ttf') format('truetype'),
+         url('caslonionicrounded-lightitalic-trial.svg#CaslonIonicRounded-LightItalic-Trial-Regular') format('svg');
+}
+
+
+@font-face {
+    font-family: 'caslonionicrounded-light-trial';
+    src: url('caslonionicrounded-light-trial.eot');
+    src: url('caslonionicrounded-light-trial.eot?#iefix') format('embedded-opentype'),
+         url('caslonionicrounded-light-trial.woff2') format('woff2'),
+         url('caslonionicrounded-light-trial.woff') format('woff'),
+         url('caslonionicrounded-light-trial.ttf') format('truetype'),
+         url('caslonionicrounded-light-trial.svg#CaslonIonicRounded-Light-Trial-Regular') format('svg');
+}
+
 html {
   font-size: 13px;
   font-family: typeface-body, serif;
@@ -1822,14 +1845,19 @@ h6 {
   margin: 0;
   padding: 0;
   font-weight: normal;
-  font-family: "CaslonIonicRoundedTrial-Light", Times, Georgia, serif;
+  font-family: "caslonionicrounded-light-trial", Times, Georgia, serif;
   line-height: 130%;
   position: relative;
   z-index: 80;
   cursor: default;
 }
 h1 {
-  font-size: 2rem;
+  font-size: 7vw;
+}
+@media (min-width: 62em) {
+  h1 {
+    font-size: 1.8vw;
+  }
 }
 ul,
 li {
@@ -1853,12 +1881,12 @@ li {
   background: none;
 }
 h1 i {
-  font-family: "CaslonIonicRoundedTrial-LightItalic", Times, Georgia, serif;
+  font-family: "caslonionicrounded-lightitalic-trial", Times, Georgia, serif;
 }
 .Display1 {
   font-size: 14vw;
   line-height: 110%;
-  font-family: "CaslonIonicRoundedTrial-Light", Times, Georgia, serif;
+  font-family: "caslonionicrounded-light-trial", Times, Georgia, serif;
 }
 @media (min-width: 62em) {
   .Display1 {
@@ -1867,7 +1895,7 @@ h1 i {
 }
 .Display1 a,
 .Display1 i {
-  font-family: "CaslonIonicRoundedTrial-LightItalic", Times, Georgia, serif;
+  font-family: "caslonionicrounded-lightitalic-trial", Times, Georgia, serif;
   font-style: normal;
 }
 .Display1 a {
@@ -2545,7 +2573,7 @@ footer a {
 }
 .site-nav-logo {
   position: absolute;
-  top: 50%;
+  top: 55%;
   left: 50%;
   margin: 0;
   transform: translate(-50%, -50%);
@@ -2601,14 +2629,14 @@ body.home .site-nav-logo {
   position: relative;
   width: 8px;
   height: 8px;
-  margin-top: -6px;
+  margin-top: -2px;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
   transform: rotate(45deg);
   transition: transform 0.18s ease, margin-top 0.18s ease;
 }
 .site-nav-explore[open] .site-nav-caret {
-  margin-top: 2px;
+  margin-top: 5px;
   transform: rotate(225deg);
 }
 .site-nav-dropdown {
@@ -6725,7 +6753,7 @@ input[type=submit] {
 .Home2 {
   --section-spacing: 12vw;
   --text-width: 38vw;
-  --page-padding: 5vw;
+  --page-padding: 10vw;
   --feature-padding: 4vw;
   --link-spacing: 2vw;
 }
@@ -6746,12 +6774,19 @@ input[type=submit] {
 }
 .HomeStart {
   min-height: 65vh;
-  align-items: flex-end;
+  align-items: center;
   padding: 0 var(--page-padding);
   box-sizing: border-box;
 }
-.HomeIntro .HomeText {
+.HomeStart .HomeText {
   padding-bottom: 3vw;
+/* background: pink; */
+  width: 100%;
+}
+@media (min-width: 62em) {
+  .HomeStart .HomeText {
+    width: 30vw;
+  }
 }
 .HomeTextSection {
   padding: var(--section-spacing) var(--page-padding);
@@ -6763,15 +6798,18 @@ input[type=submit] {
   text-align: left;
   box-sizing: border-box;
 }
-.HomeText h1,
-.HomeText p {
-  margin: 0 0 1em;
-}
 .HomeLinks {
   display: flex;
   flex-wrap: wrap;
   gap: var(--link-spacing);
   margin-top: 2vw;
+}
+.HomeLinks a {
+  transition: transform 200ms ease;
+}
+.HomeLinks a:hover {
+  opacity: 0.7;
+  transform: translateY(-0.2em);
 }
 .HomeImage {
   width: 100%;
@@ -6796,6 +6834,10 @@ input[type=submit] {
   margin-top: 1vw;
 }
 .ArtCarousel {
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
   position: relative;
   mix-blend-mode: var(--image-blend, multiply);
   width: 100%;
@@ -6803,6 +6845,9 @@ input[type=submit] {
   isolation: isolate;
 /* background: white; */
   padding: 4vw 0 12vw 0;
+}
+.ArtCarousel:active {
+  cursor: grabbing;
 }
 .ArtCarousel-track {
   display: flex;
@@ -6813,7 +6858,15 @@ input[type=submit] {
   display: flex;
   flex-shrink: 0;
   align-items: flex-end;
-  height: var(--gallery-height, 100vw);
+  height: calc(var(--gallery-height) * 2.5);
+}
+@media (min-width: 62em) {
+  .ArtCarousel-group {
+    height: var(--gallery-height, 100vw);
+  }
+}
+.ArtCarousel img {
+  -webkit-user-drag: none;
 }
 .ArtCarousel-group img {
   display: block;
@@ -6841,21 +6894,24 @@ input[type=submit] {
     max-width: 30%;
     z-index: 999;
     position: relative;
+/* margin: 20vw 0; */
   }
 }
 .HomeFeatureImage {
-  position: relative;
-  top: -30vw;
+/* position: relative; */
+  margin-top: -35vw;
   rotate: 3deg;
 }
 @media (min-width: 62em) {
   .HomeFeatureImage {
     rotate: 3deg;
-    top: -50vw;
+/* top: -50vw; */
+    margin-top: -50vw;
     margin-left: 25vw;
     z-index: 0;
-    position: relative;
+/* position: relative; */
     max-width: 70%;
+    margin-bottom: 10vw;
   }
 }
 .HomeFeature .HomeText {
@@ -6881,7 +6937,7 @@ input[type=submit] {
   .Home2 {
     --section-spacing: 28vw;
     --text-width: 80vw;
-    --page-padding: 7vw;
+    --page-padding: 4vw;
     --feature-padding: 7vw;
     --link-spacing: 6vw;
   }
