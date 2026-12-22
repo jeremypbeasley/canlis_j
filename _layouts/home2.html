@@ -74,33 +74,6 @@
 
         </section>
 
-
-      {% when 'carousel' %}
-
-        <section class="HomeCarousel">
-
-          <div class="Carousel" data-speed="{{ section.speed | default: 6000 }}">
-
-            {% for item in section.images %}
-
-              <div>
-
-                <img src="{{ item.image }}" alt="{{ item.alt | escape }}">
-
-                {% if item.caption %}
-                  <div class="Caption">
-                    {{ item.caption }}
-                  </div>
-                {% endif %}
-
-              </div>
-
-            {% endfor %}
-
-          </div>
-
-        </section>
-
       {% when 'art_carousel' %}
 
       <div class="ArtCarousel"
