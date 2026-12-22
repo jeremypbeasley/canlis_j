@@ -24,11 +24,18 @@ sections:
     speed: 40
     height: 60vw
     images:
+
       - image: /uploads/kevin1-db615c.jpg
         height: 100%
         left: 0
-        right: -3vw
-        blend: multiply
+        right: -12vw
+        blend: screen
+
+      - image: /uploads/pine2.jpg
+        height: 90%
+        left: 0
+        right: -5vw
+        blend: screen
 
       - image: /uploads/panita.jpg
         height: 85%
@@ -37,9 +44,15 @@ sections:
         blend: multiply
 
       - image: /uploads/matt.jpg
-        height: 105%
+        height: 100%
         left: 0
         right: -3vw
+        blend: multiply
+
+      - image: /uploads/snowcando.jpg
+        height: 90%
+        left: 0
+        right: -15vw
         blend: multiply
 
 
@@ -73,18 +86,13 @@ sections:
 
       - image: /uploads/kale.jpg
         height: 100%
-        right: 1vw
+        right: -2vw
         blend: multiply
 
       - image: /uploads/scallop.jpg
         height: 90%
         right: -4vw
         blend: normal
-
-      - image: /uploads/chicory.jpg
-        height: 80%
-        right: -2vw
-        blend: multiply
 
   - type: text
     align: right
@@ -95,7 +103,7 @@ sections:
         url: /lounge
 
   - type: art_carousel
-    desc: "This season’s cocktail rotation, by 18-year barman, José Castillo."
+    desc: This season’s cocktail rotation, by 18-year barman, José Castillo.
     speed: 40
     height: 50vw
     images:
@@ -116,7 +124,7 @@ sections:
 
       - image: /uploads/burns.jpg
         height: 98%
-        right: 1vw
+        right: 0vw
         blend: normal
 
       - image: /uploads/drew.jpg
@@ -126,12 +134,12 @@ sections:
 
       - image: /uploads/pine.jpg
         height: 85%
-        right: 2vw
+        right: -1vw
         blend: normal
 
       - image: /uploads/cylinder.jpg
-        height: 100%
-        right: 1vw
+        height: 95%
+        right: 0vw
         blend: normal
 
   - type: feature
@@ -152,7 +160,7 @@ sections:
       - image: /uploads/handle.jpg
         height: 75%
         left: 0
-        right: -3vw
+        right: -4vw
         blend: multiply
 
       - image: /uploads/kimonopattern.jpg
@@ -197,9 +205,9 @@ sections:
       - image: /uploads/history_01.jpg
         height: 91%
         left: 2.3vw
-        right: -10.15vw
+        right: -12.15vw
         top: 0
-        blend: normal
+        blend: multiply
 
       - image: /uploads/history_02.jpg
         height: 100%
@@ -209,7 +217,7 @@ sections:
 
       - image: /uploads/history_03.jpg
         height: 39%
-        right: -20.61vw
+        right: -22.61vw
         top: 0
         blend: multiply
         z_index: 2
@@ -235,7 +243,7 @@ sections:
 
       - image: /uploads/history_08.jpg
         height: 100%
-        right: 0
+        right: -10vw
         top: 0
         blend: normal
 
