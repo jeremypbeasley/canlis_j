@@ -1,134 +1,142 @@
+
 {% include head.html %}
 
-{{ page.content }}
+<div class="Home2 flex">
 
-{% include pdr/header.html %}
-{% include pdr/photo_feature.html %}
+  {% for section in page.sections %}
 
-<!-- TEMPLATE: SQUARE, TEXT LEFT -->
+    {% case section.type %}
 
-<!-- <div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <h1 class="mb6 Display2">{{ page.room_desc }} </h1>
-      <div class="pt5">
+      {% when 'text' %}
+
+        <section class="HomeTextSection HomeAlign--{{ section.align | default: 'left' }}">
+
+          <div class="HomeText"{% if section.width %} style="--text-width: {{ section.width }};"{% endif %}>
+
+            {% if section.title %}
+              <div class="HomeLinks pb4 mb4 border-bottom">
+                <span class="Caption">
+                  {{ section.title }}
+                </span>
+              </div>
+            {% endif %}
+
+            <h1>{{ section.text }}</h1>
+
+            {% if section.links %}
+              <div class="HomeLinks">
+                {% for link in section.links %}
+                  <a class="Caption no-underline" href="{{ link.url }}">
+                    {{ link.title }} &rarr;
+                  </a>
+                {% endfor %}
+              </div>
+            {% endif %}
+
+            {% if section.footnote %}
+              <div class="HomeLinks">
+                <span class="Caption">
+                  {{ section.footnote }}
+                </span>
+              </div>
+            {% endif %}
+
+          </div>
+
+        </section>
+
+
+      {% when 'art_carousel' %}
+
+      <div class="ArtCarousel"
+        data-speed="{{ section.speed | default: 40 }}"
+        style="--gallery-height: {{ section.height | default: '30vw' }};">
+
+        <div class="ArtCarousel-track">
+          <div class="ArtCarousel-group">
+
+            {% for image in section.images %}
+
+              <img
+                src="{{ image.image }}"
+                alt="{{ image.alt | escape }}"
+                draggable="false"
+                style="
+                  --image-height: {{ image.height | default: '100%' }};
+                  --image-width: {{ image.width | default: 'auto' }};
+                  --image-left: {{ image.left | default: '0' }};
+                  --image-right: {{ image.right | default: '0' }};
+                  --image-top: {{ image.top | default: '0' }};
+                  --image-blend: {{ image.blend | default: 'normal' }};
+                  --image-opacity: {{ image.opacity | default: 1 }};
+                  --image-z-index: {{ image.z_index | default: 'auto' }};
+                "
+              >
+
+            {% endfor %}
+
+          </div>
+        </div>
+
+        {% if section.desc %}
+
+          <div class="ArtCarouselDesc m2 d-m5">
+            {{ section.desc }}
+          </div>
+
+        {% endif %}
+
       </div>
-    </div>
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_1 }}"
-      />
-    </div>
-  </div>
-</div> -->
 
-<!-- END TEMPLATE -->
+      {% when 'photo_grid' %}
 
-<!-- TEMPLATE: DOUBLE SQUARE -->
+      {% if section.columns == 1 %}
+        <div class="row">
+          {% for image in section.images %}
+          <div class="column col-xs-12">
+            <img
+              src="{{ image.image }}"
+              alt="{{ image.alt }}"
+              class="mb4"
+            >
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
 
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_1 }}"
-      />
-    </div>
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_2 }}"
-      />
-    </div>
-  </div>
+      {% if section.columns == 2 %}
+        <div class="row">
+          {% for image in section.images %}
+          <div class="column col-xs-12 col-md-6">
+            <img
+              src="{{ image.image }}"
+              alt="{{ image.alt }}"
+              class="mb4"
+            >
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% when 'start' %}
+
+        <section class="HomeStart flex">
+          <div class="HomeText mb0 pb0">
+            <h1 class="mb0 pb0">{{ section.text }}</h1>
+          </div>
+        </section>
+
+    {% endcase %}
+
+  {% endfor %}
+
 </div>
 
 <!-- END TEMPLATE -->
-
-<!-- TEMPLATE: FULL WIDTH PHOTO -->
-
-{% if page.photo_grid_4 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-12">
-      <img
-        class=""
-        src="{{ page.photo_grid_3 }}"
-      />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-
-{% if page.photo_grid_5 && page.photo_grid_6 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_6 }}"
-      />
-    </div>
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_7 }}"
-      />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-<!-- TEMPLATE: 2/3 PHOTO -->
-
-{% if page.photo_grid_4 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-8 col-md-offset-2">
-      <img
-        class=""
-        src="{{ page.photo_grid_8 }}"
-      />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-{% if page.photo_grid_7 && page.photo_grid_8 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_9 }}"
-      />
-    </div>
-    <div class="column col-xs-12 col-md-6">
-      <img
-        class=""
-        src="{{ page.photo_grid_10 }}"
-      />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-{% include pdr/occasions.html %}
 
 {% include pdr/rooms.html %}
 
+{% include pdr/occasions.html %}
 
 {% include pdr/contactus.html %}
 

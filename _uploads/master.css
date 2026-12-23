@@ -2374,6 +2374,9 @@ footer a {
     width: 40vw;
   }
 }
+.pdr_room_options {
+  min-height: 30vw;
+}
 .pdr_room_options .row {
   flex-wrap: wrap;
 }
@@ -2653,7 +2656,7 @@ body.home .site-nav-logo {
   left: 50%;
   min-width: 180px;
   padding: 18px 24px 8px;
-  background: #3b3c37;
+  background: #35362d;
   transform: translateX(-50%);
   box-shadow: 0 5px 10px rgba(0,0,0,0.08), 0 15px 35px rgba(0,0,0,0.14);
 }
@@ -2663,7 +2666,7 @@ body.home .site-nav-logo {
   bottom: 100%;
   left: 50%;
   border: 8px solid transparent;
-  border-bottom-color: #3b3c37;
+  border-bottom-color: #35362d;
   transform: translateX(-50%);
 }
 .site-nav-dropdown ul {
@@ -2812,8 +2815,8 @@ body.home .site-nav-logo {
   --surface-color: #292a25;
 }
 .bg-brand-2 {
-  background: #3b3c37;
-  --surface-color: #3b3c37;
+  background: #35362d;
+  --surface-color: #35362d;
 }
 .bg-brand-3 {
   background: #eff0eb;
@@ -6886,7 +6889,7 @@ input[type=submit] {
   overflow: hidden;
   isolation: isolate;
 /* background: white; */
-  padding: 4vw 0 12vw 0;
+  padding: 6vw 0 6vw 0;
 }
 .ArtCarousel:active {
   cursor: grabbing;

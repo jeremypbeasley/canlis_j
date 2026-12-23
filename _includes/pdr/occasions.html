@@ -1,29 +1,31 @@
 {% assign occasion_module = site.data.pdr_occasions %}
 
 
-<div class="color-white p3 d-p10 bg-brand-1" id="anchor-occasions">
-  <h1 class="text-align-center mb6 Display2 mt10">
-    {{ occasion_module.title }}
-  </h1>
-
-  <div class="row flex room-options-row d-mb10">
-    {% for item in occasion_module.occasions %}
-      <div class="column col-xs-12 room-card col-md-3 text-align-center pb2 d-pb0">
-
-        <div class="room-card__content">
-          <p class="mb1 d-mb1 text-align-center">
-            {{ item.desc }}
-          </p>
-        </div>
-
-        <a
-          href="{{ item.link_url }}"
-          class="brand-button brand-button--light brand-button--solid"
-        >
-          {{ item.title }}
-        </a>
-
+<div class="d-p10 bg-brand-3 pdr_room_options" id="anchor-occasions">
+  <div class="row flex room-options-row">
+      <div class="column col-xs-12 col-md-2">
+        <p class="Caption mb6 Display2">
+          {{ occasion_module.title }}
+        </p>
       </div>
-    {% endfor %}
+      <div class="column col-xs-12 col-md-10">
+        <div class="row flex room-options-row d-mb10">
+          {% for item in occasion_module.occasions %}
+            <div class="column col-xs-12 col-md-6 d-pb0">
+              <div class="">
+                <a
+                  href="{{ item.link_url }}"
+                  class="mt0 pt0 mb3 no-underline  Caption"
+                >
+                  {{ item.title }} &rarr;
+                </a>
+                <p class="mt1 mb1 d-mb1">
+                  {{ item.desc }}
+                </p>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
   </div>
 </div>
