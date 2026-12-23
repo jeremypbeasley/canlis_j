@@ -3815,7 +3815,7 @@ body.home .site-nav-logo {
   padding-left: 2.5vw;
 }
 .row {
-  padding: 2vw 2vw;
+  padding: 0 2vw;
   overflow: visible;
   margin-left: 0px;
   margin-right: 0px;
@@ -3842,8 +3842,14 @@ body.home .site-nav-logo {
   padding: 0;
   margin: 0;
 }
-.column .row {
-  padding: 0 !important;
+@media only screen and (max-width: 767px) {
+  .column > .row {
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+  .column > .row > .column {
+    padding-inline: 0;
+  }
 }
 .Intro {
   min-height: 60vh;
@@ -4550,6 +4556,23 @@ body.home .site-nav-logo {
 @media (max-width: 768px) {
   .occasion-details-columns {
     column-count: 1;
+  }
+}
+@media (max-width: 767px) {
+  #anchor-rooms {
+    display: flex;
+    flex-direction: column;
+    min-height: 70vh;
+    margin-bottom: -16vw;
+  }
+  #anchor-rooms > .row {
+    flex: 1;
+    align-content: space-between;
+  }
+}
+@media (min-width: 62em) {
+  #anchor-rooms {
+    margin-top: -6vw;
   }
 }
 @-moz-keyframes fade-out {

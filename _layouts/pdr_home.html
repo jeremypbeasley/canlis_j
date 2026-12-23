@@ -14,7 +14,7 @@
           <div class="HomeText"{% if section.width %} style="--text-width: {{ section.width }};"{% endif %}>
 
             {% if section.title %}
-              <div class="HomeLinks pb4 mb4 border-bottom">
+              <div class="pb4 mb4 border-bottom">
                 <span class="Caption">
                   {{ section.title }}
                 </span>
@@ -24,9 +24,9 @@
             <h1>{{ section.text }}</h1>
 
             {% if section.links %}
-              <div class="HomeLinks">
+              <div class="HomeLinks flex pt3">
                 {% for link in section.links %}
-                  <a class="Caption no-underline" href="{{ link.url }}">
+                  <a style="width: 100%" class="Caption no-underline" href="{{ link.url }}">
                     {{ link.title }} &rarr;
                   </a>
                 {% endfor %}
@@ -34,11 +34,9 @@
             {% endif %}
 
             {% if section.footnote %}
-              <div class="HomeLinks">
-                <span class="Caption">
-                  {{ section.footnote }}
-                </span>
-              </div>
+              <p class="Caption pt6">
+                {{ section.footnote }}
+              </p>
             {% endif %}
 
           </div>

@@ -86,7 +86,7 @@
 
 
 .row {
-  padding 2vw 2vw;
+  padding 0 2vw;
   overflow visible;
   // z-index 10;
   margin-left 0px ;
@@ -119,15 +119,18 @@
   margin: 0;
 }
 
-.column
+/* .column
   .row
     padding 0 !important
+ */
 
+@media only screen and (max-width: 767px) {
+  .column > .row {
+    margin-inline: 0;
+    padding-inline: 0;
+  }
 
-// .column
-//   overflow-y visible
-//   margin-bottom 11vw
-//   // &:last-of-type
-//   //  margin-bottom 0px
-//   @media laptop
-//     margin-bottom 0px
+  .column > .row > .column {
+    padding-inline: 0;
+  }
+}

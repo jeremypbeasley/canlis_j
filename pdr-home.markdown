@@ -8,16 +8,15 @@ buyout_photo: "/uploads/hero_buyouts.jpg"
 layout: pdr_home
 sections:
 - type: text
-  title: Private Events
   align: left
-  text: 'We welcome you with a coast-to-coast reputation for creating unforgettable experiences —and a few rooms in a league of their own.'
+  text: 'We welcome you with a coast-to-coast reputation for creating unforgettable experiences —<i>and a few rooms in a league of their own.</i>'
   links:
   - title: See rooms
-    url: "/menu"
+    url: "#anchor-rooms"
   - title: Explore occasions
-    url: "/menu"
+    url: "#anchor-occasions"
   - title: Contact
-    url: "/menu"
+    url: "#anchor-contact"
 - type: art_carousel
   speed: 40
   height: 40vw
