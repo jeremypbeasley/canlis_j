@@ -11,11 +11,11 @@ sections:
   align: left
   text: 'We welcome you with a coast-to-coast reputation for creating unforgettable experiences —<i>and a few rooms in a league of their own.</i>'
   links:
-  - title: See rooms
+  - title: Our rooms
     url: "#anchor-rooms"
-  - title: Explore occasions
+  - title: Experiences
     url: "#anchor-occasions"
-  - title: Contact
+  - title: Contact us
     url: "#anchor-contact"
 - type: art_carousel
   speed: 40
@@ -57,13 +57,18 @@ sections:
   - image: "/uploads/mingle2.jpg"
     height: 94%
     left: 0
-    right: "-1vw"
-    blend: screen
+    right: "-10vw"
+    blend: multiply
+  - image: "/uploads/purple.png"
+    height: 150%
+    left: 0
+    right: "-15vw"
+    blend: multiply
   - image: "/uploads/wedding4.jpg"
-    height: 100%
+    height: 120%
     left: 0
     right: "-5vw"
-    blend: screen
+    blend: multiply
 
 
 

@@ -1854,6 +1854,11 @@ h6 {
 h1 {
   font-size: 7vw;
 }
+@media (min-width: 48em) {
+  h1 {
+    font-size: 4vw;
+  }
+}
 @media (min-width: 62em) {
   h1 {
     font-size: 1.8vw;
@@ -6839,7 +6844,7 @@ input[type=submit] {
   justify-content: flex-end;
 }
 .HomeStart {
-  min-height: 35vh;
+  min-height: 45vh;
   align-items: center;
   padding: 0 var(--page-padding);
   box-sizing: border-box;
@@ -6848,12 +6853,17 @@ input[type=submit] {
   padding-bottom: 3vw;
 /* background: pink; */
   width: 100%;
-  margin-bottom: -35vw;
+  margin-bottom: -45vw;
+}
+@media (min-width: 62em) {
+  .HomeStart {
+    min-height: 10vh;
+  }
 }
 @media (min-width: 62em) {
   .HomeStart .HomeText {
     width: 30vw;
-    margin-bottom: -15vw;
+    margin-bottom: -10vw;
   }
 }
 .HomeTextSection {

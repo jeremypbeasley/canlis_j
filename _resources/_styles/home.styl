@@ -32,7 +32,7 @@
 /* INTRO */
 
 .HomeStart {
-  min-height: 35vh;
+  min-height: 45vh;
   align-items:center;
   padding: 0 var(--page-padding);
   box-sizing: border-box;
@@ -42,13 +42,19 @@
   padding-bottom: 3vw;
   /* background: pink; */
   width: 100%;
-  margin-bottom: -35vw;
+  margin-bottom: -45vw;
+}
+
+@media laptop {
+  .HomeStart {
+    min-height: 10vh;
+  }
 }
 
 @media laptop {
   .HomeStart .HomeText {
     width: 30vw;
-    margin-bottom: -15vw;
+    margin-bottom: -10vw;
   }
 }
 

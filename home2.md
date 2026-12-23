@@ -91,7 +91,7 @@ sections:
   - title: Visit the lounge
     url: "/lounge"
 - type: art_carousel
-  desc: This season’s cocktail rotation, by 18-year barman, José Castillo.
+  desc: Curated cocktails by 18-year barman, José Castillo and team.
   speed: 40
   height: 50vw
   images:
