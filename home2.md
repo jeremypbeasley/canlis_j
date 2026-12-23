@@ -1,5 +1,5 @@
 ---
-title: Canlis — Family-owned fine dining, overlooking Seattle, since 1950.
+title: Family-owned fine dining, overlooking Seattle, since 1950.
 is_alert_shown: false
 intro_video: "/uploads/bgvideo.mp4"
 intro_video_aria_label: Drone video, slowly approaching Canlis peeking over Lake Union
@@ -20,7 +20,7 @@ sections:
   desc: Architecture designed by Roland Terry in 1950 with later contributions by
     Jim Cutler and George Suyama.
   speed: 40
-  height: 60vw
+  height: 50vw
   images:
   - image: "/uploads/kevin1-db615c.jpg"
     height: 100%
@@ -63,7 +63,7 @@ sections:
   images:
   - image: "/uploads/pork2026.jpg"
     height: 100%
-    right: "-5vw"
+    right: "-2vw"
     blend: normal
   - image: "/uploads/chicory.jpg"
     height: 80%
@@ -158,7 +158,7 @@ sections:
   - image: "/uploads/drive.jpg"
     height: 90%
     right: "-5vw"
-    blend: normal
+    blend: multiply
   - image: "/uploads/horiuchi.jpg"
     height: 100%
     right: "-5vw"
@@ -218,4 +218,3 @@ sections:
     top: 0
     blend: normal
 ---
-
