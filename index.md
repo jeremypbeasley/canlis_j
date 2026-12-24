@@ -60,8 +60,8 @@ sections:
   - image: "/uploads/execpainting.jpg"
     height: 45%
     left: 0
-    top: -25vw
-    right: "0vw"
+    top: "-25vw"
+    right: 0vw
     blend: normal
     z-index: 999
 - type: text
@@ -100,9 +100,8 @@ sections:
     blend: normal
   - image: "/uploads/hally.jpg"
     height: 110%
-    right: "0vw"
+    right: 0vw
     blend: multiply
-
 - type: text
   align: right
   text: 'Our storied lounge features an a la carte menu, contemporary cocktails and
@@ -240,3 +239,4 @@ sections:
     top: 0
     blend: normal
 ---
+

@@ -9,7 +9,8 @@ layout: pdr_home
 sections:
 - type: text
   align: left
-  text: 'We welcome you with a coast-to-coast reputation for creating unforgettable experiences —<i>and a few rooms in a league of their own.</i>'
+  text: 'We welcome you with a coast-to-coast reputation for creating unforgettable
+    experiences     —<i>and a few rooms in a league of their own.</i>'
   links:
   - title: Our rooms
     url: "#anchor-rooms"
@@ -38,7 +39,9 @@ sections:
     blend: screen
 - type: text
   align: left
-  text: '“Soaring, airy feeling of a magnificently located midcentury modern home whose floor-to-ceiling windows offer panoramas of Lake Union, the Cascade mountains, and Seattle.”'
+  text: "“Soaring, airy feeling of a magnificently located midcentury modern home
+    whose floor-to-ceiling windows offer panoramas of Lake Union, the Cascade mountains,
+    and Seattle.”"
   footnote: "— Architectural Digest"
 - type: art_carousel
   speed: 40
@@ -59,17 +62,10 @@ sections:
     left: 0
     right: "-10vw"
     blend: multiply
-  #- image: "/uploads/purple.png"
-    #height: 150%
-    ##left: 0
-    #right: "-15vw"
-    #blend: multiply
   - image: "/uploads/wedding4.jpg"
     height: 120%
     left: 0
     right: "-5vw"
     blend: multiply
-
-
-
 ---
+
