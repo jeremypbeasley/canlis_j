@@ -10,7 +10,6 @@ alert_color: "#F0AA48"
 og_title: Canlis Restaurant
 og_photo: "/uploads/kevin1-db615c.jpg"
 og_desc: Family-owned fine dining, overlooking Seattle, since 1950.
-layout: home2
 sections:
 - type: start
   text: 'Family-owned fine dining, overlooking Seattle, <i>since 1950</i>.
@@ -136,7 +135,7 @@ sections:
     height: 95%
     right: "-3vw"
     blend: screen
-  - image: "/uploads/pine.jpg"
+  - image: "/uploads/newdrink.jpg"
     height: 85%
     right: "-5vw"
     blend: screen
@@ -238,5 +237,6 @@ sections:
     right: "-10vw"
     top: 0
     blend: normal
+layout: home2
 ---
 
