@@ -42,7 +42,7 @@ sections:
   footnote: "— Architectural Digest"
 - type: art_carousel
   speed: 40
-  height: 30vw
+  height: 40vw
   images:
   - image: "/uploads/alex.jpg"
     height: 100%
@@ -59,11 +59,11 @@ sections:
     left: 0
     right: "-10vw"
     blend: multiply
-  - image: "/uploads/purple.png"
-    height: 150%
-    left: 0
-    right: "-15vw"
-    blend: multiply
+  #- image: "/uploads/purple.png"
+    #height: 150%
+    ##left: 0
+    #right: "-15vw"
+    #blend: multiply
   - image: "/uploads/wedding4.jpg"
     height: 120%
     left: 0
