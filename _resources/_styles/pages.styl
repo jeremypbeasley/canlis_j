@@ -984,3 +984,23 @@
     column-count: 1;
   }
 }
+
+@media (max-width: 767px) {
+  #anchor-rooms {
+    display: flex;
+    flex-direction: column;
+    min-height: 70vh;
+    margin-bottom: -16vw;
+  }
+
+  #anchor-rooms > .row {
+    flex: 1;
+    align-content: space-between;
+  }
+}
+
+@media laptop {
+  #anchor-rooms {
+    margin-top: -6vw
+  }
+}

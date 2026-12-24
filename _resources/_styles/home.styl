@@ -1,7 +1,7 @@
 /* HOMEPAGE SETTINGS */
 
 .Home2 {
-  --section-spacing: 12vw;
+  --section-spacing: 8vw;
   --text-width: 38vw;
   --page-padding: 10vw;
   --feature-padding: 4vw;
@@ -32,7 +32,7 @@
 /* INTRO */
 
 .HomeStart {
-  min-height: 35vh;
+  min-height: 45vh;
   align-items:center;
   padding: 0 var(--page-padding);
   box-sizing: border-box;
@@ -42,13 +42,19 @@
   padding-bottom: 3vw;
   /* background: pink; */
   width: 100%;
-  margin-bottom: -35vw;
+  margin-bottom: -45vw;
+}
+
+@media laptop {
+  .HomeStart {
+    min-height: 10vh;
+  }
 }
 
 @media laptop {
   .HomeStart .HomeText {
     width: 30vw;
-    margin-bottom: -15vw;
+    margin-bottom: -10vw;
   }
 }
 
@@ -134,7 +140,7 @@
   overflow: hidden;
   isolation: isolate;
   /* background: white; */
-  padding: 4vw 0 12vw 0;
+  padding: 6vw 0 6vw 0;
 }
 
 .ArtCarousel:active {

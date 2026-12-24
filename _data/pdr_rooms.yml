@@ -1,11 +1,9 @@
-title: Explore our private rooms
+title: Rooms
+desc: Menu starting at $135 / person
 rooms:
   - title: The Penthouse
     desc: >-
-      Originally built as our grandfather’s residence, the Penthouse sits
-      above our dining room and is approximately 1,500 square feet. It
-      features a full-service bar, dining-room views, wrap-around views of
-      Lake Union and the Cascade Mountains, and a baby grand piano.
+      Originally used as our grandfather’s residence, the upstairs penthouse features sweeping views of both the main dining room below and the Cascade mountains beyond. Its 1500 square feet of floor to ceiling windows include a full service bar and baby grand piano.
     capacity: "25–110"
     link_title: Explore the room
     link_url: /private-events/the-penthouse/

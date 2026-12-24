@@ -1,37 +1,41 @@
 {% assign room_module = site.data.pdr_rooms %}
 
 
-<div class="pdr_room_options color-white p3 d-p10 bg-brand-2" id="anchor-rooms">
-  <h1 class="text-align-center mb6 Display2 mt10">
-    {{ room_module.title }}
-  </h1>
-
-  <div class="row flex room-options-row d-mb10">
-    {% for item in room_module.rooms %}
-      <div class="column col-xs-12 col-md-6 room-card text-align-center pb6 d-pb0">
-
-        <div class="room-card__content d-pr10 d-pl10">
-          <h2 class="mb2 d-mb4 Display2">
-            {{ item.title }}
-          </h2>
-
-          <p class="mb2 d-mb4 text-align-center">
-            <em>Capacity: {{ item.capacity }}</em>
-          </p>
-
-          <p class="mb2 d-mb4 text-align-center">
-            {{ item.desc }}
-          </p>
-        </div>
-
-        <a
-          href="{{ item.link_url }}"
-          class="brand-button brand-button--light brand-button--transparent"
-        >
-          {{ item.link_title }}
-        </a>
-
+<div class="pdr_room_options color-white p3 d-p10 bg-brand-2 pt5" id="anchor-rooms">
+  <div class="row d-mt10">
+      <div class="column col-xs-12 col-md-2">
+        <p class="Caption mb2 mt1 d-mt0">{{ room_module.title }}</p>
+        <p>{{ room_module.desc }}</p>
       </div>
-    {% endfor %}
+      <div class="column col-xs-12 col-md-10">
+        <div class="row flex room-options-row d-mb0 mb0">
+          {% for item in room_module.rooms %}
+            <div class="column col-xs-12 col-md-6 room-card d-pb0 mb0">
+              <a
+                href="{{ item.link_url }}"
+                class="no-underline color-white"
+              >
+                <div class="room-card__content">
+                  <h1 class="mb2 d-mb4">
+                    {{ item.title }}
+                  </h1>
+                  <p class="mb2 d-mb0">
+                    {{ item.desc }} <em>Capacity: {{ item.capacity }}</em>
+                  </p>
+                  <p>
+                    <p>
+                      <a
+                      href="{{ item.link_url }}"
+                      class="Caption no-underline color-white"
+                    >
+                      See room &rarr;
+                      </a>
+                    </p>
+                </div>
+              </a>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
   </div>
 </div>
