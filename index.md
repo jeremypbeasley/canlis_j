@@ -135,10 +135,6 @@ sections:
     height: 95%
     right: "-3vw"
     blend: screen
-  - image: "/uploads/newdrink.jpg"
-    height: 85%
-    right: "-5vw"
-    blend: screen
   - image: "/uploads/cylinder.jpg"
     height: 95%
     right: 0vw
