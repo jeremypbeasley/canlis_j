@@ -147,7 +147,7 @@ sections:
 '
   links:
   - title: See The Manual
-    url: "/studio/the-manual/"
+    url: "/studio/"
   description: 'The Manual, Vol. 01 – A yearbook and field guide: 350 pages of stories,
     portraits, archival photos and essays about how we see hospitality and run a restaurant.
 
