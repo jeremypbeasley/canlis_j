@@ -8,35 +8,39 @@ menu_description: We offer a 6-course dining experience. We'll ask that you begi
 disclaimer: A 20% service charge will be added to your final bill. 100% of this service
   charge is retained by Canlis.
 course_1:
-- title: Sablefish
-  desc: chili XO, brassica greens, and dulse
-- title: Porcini
-  desc: winter squash, gremolata, and asian pear
-- title: Chowder
-  desc: manila clam, geoduck, and kasu
+- title: Seared Sablefish
+  desc: spot prawn chili butter and tempura-fried greens
+- title: Winter Squash
+  desc: pickled pear, porcini and king trumpet mushrooms
+- title: Clam Chowder
+  desc: brown butter croutons, geoduck, and caviar
 course_2:
-- title: Halibut
-  desc: chanterelle, radish, and dashi
-- title: Cabbage
-  desc: leek and koji cream with hazelnut pesto
-- title: Pork
-  desc: quince, turnip, and rosemary
-- title: Beef
-  desc: parmesean flan and cauliflower
+- title: Char-Broiled Trout
+  desc: creamy yukon potatos, chickpea miso, and lemon
+- title: Roasted Cabbage
+  desc: crispy leeks and koji cream with hazelnut pesto
+- title: Grilled Pork Collar
+  desc: quince and honey glaze, charred turnip, and rosemary
+- title: Dry-Aged Striploin
+  desc: parmesan flan and cauliflower
 - title: or
   desc: 
-- title: Dry-Aged Duck
-  desc: "beluga lentil porridge with black truffle,\nduck confit caponet,\nduck fat
-    roasted carrots, winter citrus, and chicories.\n \n+$55 per person"
+- title: Crispy Whole duck
+  desc: |-
+    honey-glazed and dusted in fennel pollen,
+    black trumpet mushroom lentil porridge,
+    duck confit, caramelized carrots with winter citrus
+
+    +$55 per person
 course_3:
-- title: Soufflé
-  desc: hazelnut and chocolate anglaise
-- title: Goat Cheese
-  desc: blood orange and carmen pepper jelly
-- title: Meyer Lemon
-  desc: yogurt, white chocolate, and honey
-- title: Pear
-  desc: nocino caramel and cognac cannelé
+- title: Hazelnut Soufflé
+  desc: a Canlis classic with melted milk chocolate
+- title: Goat Milk Cheese
+  desc: sweet pepper jelly and blood orange
+- title: Meyer Lemon Parfait
+  desc: whipped frozen yogurt, white chocolate, and honey
+- title: Cider-Poached Pear
+  desc: drunken caramel, cognac canelé, and maple ice cream
 - title: "—"
   desc: 
 - title: 'Canlis Salad '
