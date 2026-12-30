@@ -73,7 +73,7 @@ sections:
   - title: View the current menu
     url: "/menu"
 - type: art_carousel
-  desc: A peek at current and past menus, dishes and ingredients
+  desc: A peek at current and past dishes and ingredients
   speed: 40
   height: 40vw
   images:
