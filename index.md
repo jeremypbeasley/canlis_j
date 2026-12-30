@@ -129,9 +129,13 @@ sections:
     blend: multiply
   - image: "/uploads/burns.jpg"
     height: 98%
-    right: "-5vw"
+    right: "-2vw"
     blend: screen
-  - image: "/uploads/drew.jpg"
+  - image: "/uploads/drinkdrink.jpg"
+    height: 90%
+    right: "-1vw"
+    blend: screen
+  - image: "/uploads/drewdrew.jpg"
     height: 95%
     right: "-3vw"
     blend: screen
