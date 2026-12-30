@@ -68,5 +68,8 @@ sections:
     left: 0
     right: "-5vw"
     blend: multiply
+- type: rooms
+- type: occasions
+- type: contactus
 
 ---

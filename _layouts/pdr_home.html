@@ -140,6 +140,18 @@
           </div>
         </section>
 
+      {% when 'contactus' %}
+
+        {% include pdr/contactus.html %}
+
+      {% when 'rooms' %}
+
+        {% include pdr/rooms.html %}
+
+      {% when 'occasions' %}
+
+        {% include pdr/occasions.html %}
+
     {% endcase %}
 
   {% endfor %}
@@ -147,11 +159,5 @@
 </div>
 
 <!-- END TEMPLATE -->
-
-{% include pdr/rooms.html %}
-
-{% include pdr/occasions.html %}
-
-{% include pdr/contactus.html %}
 
 {% include footer.html %}
