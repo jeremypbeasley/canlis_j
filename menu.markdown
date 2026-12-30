@@ -3,8 +3,7 @@ title: Menu
 date: 2016-11-10 10:09:00 -08:00
 og_photo: "/uploads/pork.jpg"
 menu_cost: 185
-menu_description: We offer a 6-course dining experience. We'll ask that you begin
-  your evening by choosing 3 of those courses, and we'll take care of the rest.
+menu_description: Six course dinner menu. We ask that you begin your evening by choosing three of those courses. We'll take care of the rest.
 disclaimer: A 20% service charge will be added to your final bill. 100% of this service
   charge is retained by Canlis.
 course_1:
@@ -24,7 +23,7 @@ course_2:
 - title: Dry-Aged Striploin
   desc: parmesan flan and cauliflower
 - title: or
-  desc: 
+  desc:
 - title: Crispy Whole duck
   desc: |-
     honey-glazed and dusted in fennel pollen,
@@ -42,7 +41,7 @@ course_3:
 - title: Cider-Poached Pear
   desc: drunken caramel, cognac canelé, and maple ice cream
 - title: "—"
-  desc: 
+  desc:
 - title: 'Canlis Salad '
   desc: The original! If you would like an additional course from our 1950 menu, these
     are prepared tableside for the entire party. +$20 per person
@@ -59,4 +58,3 @@ plates:
 menu_date: "—"
 layout: menu
 ---
-

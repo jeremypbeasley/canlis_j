@@ -103,7 +103,7 @@ sections:
     blend: multiply
 - type: text
   align: right
-  text: 'Our storied lounge features an a la carte menu, contemporary cocktails and
+  text: 'Our storied lounge features an à la carte menu, contemporary cocktails and
     timeless classics from our archives. Live piano every night. Walk-ins only.
 
 '
@@ -111,7 +111,7 @@ sections:
   - title: Visit the lounge
     url: "/lounge"
 - type: art_carousel
-  desc: Curated cocktails by 18-year barman, José Castillo and team.
+  desc: Curated cocktails by 18-year barman José Castillo and team.
   speed: 40
   height: 50vw
   images:
@@ -235,4 +235,3 @@ sections:
     blend: normal
 layout: home2
 ---
-

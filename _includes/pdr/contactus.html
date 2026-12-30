@@ -1,5 +1,7 @@
 <!-- TEMPLATE: OUTRO -->
 
+{% assign contact = page.contactus %}
+
 <script>
   (function (window, document) {
     if (window.palcon) {
@@ -27,66 +29,91 @@
   palcon.init("14466f6b-4188-416b-9da9-61cb251cd321");
 </script>
 
-<div class="p5 bg-brand-3 bg-brand-4" id="anchor-contact">
-  <div class="row d-m10">
-    <div class="column col-xs-12 col-md-10 col-md-offset-2">
-      <div class="row">
-        <div class="column col-xs-12 col-md-4">
-          <img src="/uploads/emma.jpg" alt="Emma Holmgren" class="circle fullWidth">
-        </div>
-        <div class="column col-xs-12 col-md-6">
-          <h1 class="mb4">Hi, I'm Emma,<br /> <i>Private Events Manager.</i></h1>
-          <p class="op50">
-            I’d love to help bring your event to life. Reach out for any reason at all, or say the word and we’ll get started creating something unforgettable.
-          </p>
-          <div class="flex">
-            <a
-              href="mailto:events@canlis.com"
-               class="Caption brand-button brand-button--dark brand-button--solid mb3 mr2"
-               aria-label="Email Private Dining"
-               target="_blank"
-               rel="noopener noreferrer">
-              Email
-            </a>
-            <a
-              href="tel:2062989550"
-               class="Caption brand-button brand-button--light brand-button--solid mb3 mr2"
-               aria-label="Call Private Dining"
-               target="_blank"
-               rel="noopener noreferrer">
-              Call
-            </a>
-            <!-- <a
-              href=""
-               class="Caption brand-button brand-button--light brand-button--solid mb5"
-               aria-label="Schedule a tour of private dining"
-               target="_blank"
-               rel="noopener noreferrer">
-            Schedule a tour
-            </a> -->
+{% if contact %}
+  <div class="p5 bg-brand-4" id="anchor-contact">
+    <div class="row d-m10">
+      <div class="column col-xs-12 col-md-10 col-md-offset-2">
+        <div class="row">
+
+          <div class="column col-xs-12 col-md-4">
+            <img
+              src="{{ contact.photo }}"
+              alt="{{ contact.photo_alt | default: contact.name | escape }}"
+              class="circle fullWidth"
+            >
           </div>
-            <a href="https://cal.com/canlis-private-events"
-               class="Caption no-underline palconTrigger mb2 d-mb2 d-mt1"
-               role="button"
-               onclick="return false;">
-              Schedule a tour  &rarr;
-            </a>
-            <a href="#"
-               class="Caption no-underline palconTrigger mb2 d-mb0 d-mt1"
-               role="button"
-               onclick="return false;">
-              See room availability  &rarr;
-            </a>
+
+          <div class="column col-xs-12 col-md-6">
+
+            <h1 class="mb4">
+              Hi, I'm {{ contact.name }},<br />
+              <i>{{ contact.title }}.</i>
+            </h1>
+
+            <p class="op50">
+              {{ contact.text }}
+            </p>
+
+            <div class="flex">
+
+              {% if contact.email %}
+                <a
+                  href="mailto:{{ contact.email }}"
+                  class="Caption brand-button brand-button--dark brand-button--solid mb3 mr2"
+                  aria-label="Email Private Dining"
+                >
+                  Email
+                </a>
+              {% endif %}
+
+              {% if contact.phone %}
+                <a
+                  href="tel:{{ contact.phone }}"
+                  class="Caption brand-button brand-button--light brand-button--solid mb3 mr2"
+                  aria-label="Call Private Dining"
+                >
+                  Call
+                </a>
+              {% endif %}
+
+            </div>
+
+            {% if contact.tour_url %}
+              <a
+                href="{{ contact.tour_url }}"
+                class="Caption no-underline mb2 d-mb2 d-mt1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ contact.tour_label }} &rarr;
+              </a>
+            {% endif %}
+
+            {% if contact.availability_label %}
+              <a
+                href="#"
+                class="Caption no-underline palconTrigger mb2 d-mb0 d-mt1"
+                role="button"
+                onclick="return false;"
+              >
+                {{ contact.availability_label }} &rarr;
+              </a>
+            {% endif %}
+
+          </div>
         </div>
       </div>
     </div>
   </div>
-</div>
+{% endif %}
 
-<div class="p10 d-pt10">
-  <p class="text-align-center"><br /><br />
-    <em>Photography by Bloom & Wander Co., Kevin Scott, Kimberly Person, Jana Early, and Jeremy P. Beasley</em>
-  </p>
-</div>
+{% if page.photography_credit %}
+  <div class="p10 d-pt10">
+    <p class="text-align-center">
+      <br /><br />
+      <em>{{ page.photography_credit }}</em>
+    </p>
+  </div>
+{% endif %}
 
 <!-- END TEMPLATE -->
