@@ -24,12 +24,9 @@ course_2:
 - title: Dry-Aged Striploin
   desc: parmesan flan and cauliflower
 - title: Crispy Whole Duck
-  desc: |-
-    honey-glazed and dusted in fennel pollen,
-    black trumpet mushroom lentil porridge,
-    duck confit, caramelized carrots with winter citrus
-
-    Serves two ~ $110
+  desc: "honey-glazed and dusted in fennel pollen,\nblack trumpet mushroom lentil
+    porridge,\nduck confit, caramelized carrots with winter citrus.      \n\nServes
+    two ~ $110"
 course_3:
 - title: Hazelnut Soufflé
   desc: a Canlis classic with melted milk chocolate
