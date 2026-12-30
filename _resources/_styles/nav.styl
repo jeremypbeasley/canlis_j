@@ -8,17 +8,13 @@
 
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
 
-  height: 110px;
-  padding: 0 3rem;
-
-  /* background: red; */
-  /* border-bottom: 1px solid brand-color-4; */
-  /* margin-top: 90px */
+  height: 80px;
+  padding: 0 4vw;
 }
 
-..home .home-opening-step-1 {
+.home .home-opening-step-1 {
   display: none !important;
   opacity: 0 !important;
 }
@@ -29,17 +25,23 @@
    ========================================================================== */
 
 .site-nav-logo {
-  position: absolute;
-  top: 55%;
-  left: 50%;
-  margin: 0;
-  transform: translate(-50%, -50%);
-  white-space: nowrap;
-  /* display: none; */
-}
+  position: relative;
+  order: -1;
+  margin: 0 auto 0 0;
+  flex-shrink: 0;
 
-body.home .site-nav-logo {
-  display: none;
+  white-space: nowrap;
+  width: 8rem;
+  height: 1.75rem;
+
+  background-image: url("/uploads/canlis_logo_new.svg");
+  background-repeat: no-repeat;
+  text-indent: -9999999px;
+  background-size: 100%;
+  background-position: center;
+  border: none;
+  color: color-background;
+  z-index: 100;
 }
 
 
@@ -51,11 +53,15 @@ body.home .site-nav-logo {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+
+  padding: .55rem .8rem;
 
   border: 1px solid rgba(70, 70, 60, .4);
   border-radius: 5px;
 
   text-decoration: none;
+  white-space: nowrap;
 }
 
 
@@ -64,7 +70,7 @@ body.home .site-nav-logo {
    ========================================================================== */
 
 .site-nav-links {
-  display: flex;
+  display: none;
   align-items: center;
   gap: 4rem;
 
@@ -81,11 +87,11 @@ body.home .site-nav-logo {
    ========================================================================== */
 
 .site-nav-mobile {
-  display: none;
+  display: flex;
   align-items: center;
+  flex-shrink: 0;
 
-  /* margin-left: auto; */
-  margin-left: 2em;
+  margin-left: 1rem;
 }
 
 
@@ -112,7 +118,9 @@ body.home .site-nav-logo {
   display: flex;
   align-items: center;
   gap: .45rem;
-  margin-right: 1rem;
+
+  margin-right: 0;
+
   cursor: pointer;
   user-select: none;
 }
@@ -185,6 +193,25 @@ body.home .site-nav-logo {
 }
 
 
+/* Mobile dropdown */
+
+.site-nav-dropdown-mobile {
+  right: 0;
+  left: auto;
+
+  min-width: 210px;
+
+  transform: none;
+}
+
+.site-nav-dropdown-mobile::before {
+  right: 18px;
+  left: auto;
+
+  transform: none;
+}
+
+
 /* ==========================================================================
    MENU ITEMS
    ========================================================================== */
@@ -232,41 +259,43 @@ body.home .site-nav-logo {
 
 
 /* ==========================================================================
-   MOBILE
+   LAPTOP / DESKTOP
    ========================================================================== */
 
-@media (max-width: 767px) {
+@media laptop {
 
   .site-nav {
-    height: 80px;
-    padding: 0 1rem;
+    justify-content: space-between;
+
+    height: 110px;
+    padding: 0 3rem;
   }
 
-  .site-nav-desktop {
-    display: none;
-  }
+  .site-nav-logo {
+    position: absolute;
+    order: 0;
 
-  .site-nav-mobile {
-    display: flex;
+    top: 52%;
+    left: 50%;
+    margin: 0;
+
+    transform: translate(-50%, -50%);
   }
 
   .site-nav-button {
-    padding: .55rem .8rem;
+    padding: revert-layer;
   }
 
-  .site-nav-dropdown-mobile {
-    right: 0;
-    left: auto;
-
-    min-width: 210px;
-
-    transform: none;
+  .site-nav-links {
+    display: flex;
   }
 
-  .site-nav-dropdown-mobile::before {
-    right: 18px;
-    left: auto;
-
-    transform: none;
+  .site-nav-mobile {
+    display: none;
   }
+
+  .site-nav-trigger {
+    margin-right: 1rem;
+  }
+
 }
