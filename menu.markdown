@@ -22,15 +22,10 @@ course_2:
   desc: quince and honey glaze, charred turnip, and rosemary
 - title: Dry-Aged Striploin
   desc: parmesan flan and cauliflower
-- title: or
-  desc:
-- title: Crispy Whole duck
-  desc: |-
-    honey-glazed and dusted in fennel pollen,
-    black trumpet mushroom lentil porridge,
-    duck confit, caramelized carrots with winter citrus
-
-    +$55 per person
+- title: Crispy Whole Duck
+  desc: "honey-glazed and dusted in fennel pollen,\nblack trumpet mushroom lentil
+    porridge,\nduck confit, caramelized carrots with winter citrus.      \n\nserves
+    two ~ $110"
 course_3:
 - title: Hazelnut Soufflé
   desc: a Canlis classic with melted milk chocolate
