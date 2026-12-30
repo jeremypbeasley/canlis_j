@@ -15,7 +15,7 @@ course_1:
 - title: Clam Chowder
   desc: brown butter croutons, geoduck, and caviar
 - title: "—"
-  desc: 
+  desc:
 - title: Canlis Salad
   desc: The original! If you would like an additional course from our 1950 menu, these
     are prepared tableside for the entire party. +$20 per person
@@ -52,6 +52,35 @@ plates:
   plate4: "/uploads/E94A3F01-AC5B-41E0-98FB-066B307B592E.JPG"
   plate4_aria_label: Squash with stone fruit and goat cheese
 menu_date: "—"
+sections:
+- type: art_carousel
+  desc:
+  speed: 40
+  height: 40vw
+  images:
+  - image: "/uploads/pork2026.jpg"
+    height: 100%
+    right: "-2vw"
+    blend: normal
+  - image: "/uploads/chicory.jpg"
+    height: 80%
+    right: "-10vw"
+    blend: multiply
+  - image: "/uploads/fennel.png"
+    height: 100%
+    right: "-20vw"
+    blend: multiply
+  - image: "/uploads/kale.jpg"
+    height: 100%
+    right: "-2vw"
+    blend: multiply
+  - image: "/uploads/scallop.jpg"
+    height: 90%
+    right: "-4vw"
+    blend: normal
+  - image: "/uploads/hally.jpg"
+    height: 110%
+    right: 0vw
+    blend: multiply
 layout: menu
 ---
-

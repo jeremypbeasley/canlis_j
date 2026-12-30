@@ -77,7 +77,55 @@
   </div>
 </div>
 
-  <div class="Divider mt4 mb8 d-mb10"></div>
+  {% for section in page.sections %}
+
+    {% case section.type %}
+
+      {% when 'art_carousel' %}
+
+      <div class="ArtCarousel"
+        data-speed="{{ section.speed | default: 40 }}"
+        style="--gallery-height: {{ section.height | default: '30vw' }};">
+
+        <div class="ArtCarousel-track">
+          <div class="ArtCarousel-group">
+
+            {% for image in section.images %}
+
+              <img
+                src="{{ image.image }}"
+                alt="{{ image.alt | escape }}"
+                draggable="false"
+                style="
+                  --image-height: {{ image.height | default: '100%' }};
+                  --image-width: {{ image.width | default: 'auto' }};
+                  --image-left: {{ image.left | default: '0' }};
+                  --image-right: {{ image.right | default: '0' }};
+                  --image-top: {{ image.top | default: '0' }};
+                  --image-blend: {{ image.blend | default: 'normal' }};
+                  --image-opacity: {{ image.opacity | default: 1 }};
+                  --image-z-index: {{ image.z_index | default: 'auto' }};
+                "
+              >
+
+            {% endfor %}
+
+          </div>
+        </div>
+
+        {% if section.desc %}
+
+          <div class="ArtCarouselDesc m2 d-m5">
+            {{ section.desc }}
+          </div>
+
+        {% endif %}
+
+      </div>
+
+    {% endcase %}
+
+  {% endfor %}
 
 <div class="column col-xs-12 align-center text-align-center ">
   <div class="d-mb10 align-center text-align-center">{{ page.disclaimer | markdownify }}</div>
