@@ -1,6 +1,6 @@
 <!-- TEMPLATE: OUTRO -->
 
-{% assign contact = page.contactus %}
+{% assign contact_module = site.data.pdr_contactus %}
 
 <script>
   (function (window, document) {
@@ -29,7 +29,8 @@
   palcon.init("14466f6b-4188-416b-9da9-61cb251cd321");
 </script>
 
-{% if contact %}
+{% if contact_module %}
+
   <div class="p5 bg-brand-4" id="anchor-contact">
     <div class="row d-m10">
       <div class="column col-xs-12 col-md-10 col-md-offset-2">
@@ -37,8 +38,8 @@
 
           <div class="column col-xs-12 col-md-4">
             <img
-              src="{{ contact.photo }}"
-              alt="{{ contact.photo_alt | default: contact.name | escape }}"
+              src="{{ contact_module.photo }}"
+              alt="{{ contact_module.photo_alt | default: contact_module.name | escape }}"
               class="circle fullWidth"
             >
           </div>
@@ -46,19 +47,19 @@
           <div class="column col-xs-12 col-md-6">
 
             <h1 class="mb4">
-              Hi, I'm {{ contact.name }},<br />
-              <i>{{ contact.title }}.</i>
+              Hi, I'm {{ contact_module.name }},<br />
+              <i>{{ contact_module.title }}.</i>
             </h1>
 
             <p class="op50">
-              {{ contact.text }}
+              {{ contact_module.text }}
             </p>
 
             <div class="flex">
 
-              {% if contact.email %}
+              {% if contact_module.email %}
                 <a
-                  href="mailto:{{ contact.email }}"
+                  href="mailto:{{ contact_module.email }}"
                   class="Caption brand-button brand-button--dark brand-button--solid mb3 mr2"
                   aria-label="Email Private Dining"
                 >
@@ -66,9 +67,9 @@
                 </a>
               {% endif %}
 
-              {% if contact.phone %}
+              {% if contact_module.phone %}
                 <a
-                  href="tel:{{ contact.phone }}"
+                  href="tel:{{ contact_module.phone }}"
                   class="Caption brand-button brand-button--light brand-button--solid mb3 mr2"
                   aria-label="Call Private Dining"
                 >
@@ -78,25 +79,25 @@
 
             </div>
 
-            {% if contact.tour_url %}
+            {% if contact_module.tour_url %}
               <a
-                href="{{ contact.tour_url }}"
+                href="{{ contact_module.tour_url }}"
                 class="Caption no-underline mb2 d-mb2 d-mt1"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {{ contact.tour_label }} &rarr;
+                {{ contact_module.tour_label }} &rarr;
               </a>
             {% endif %}
 
-            {% if contact.availability_label %}
+            {% if contact_module.availability_label %}
               <a
                 href="#"
                 class="Caption no-underline palconTrigger mb2 d-mb0 d-mt1"
                 role="button"
                 onclick="return false;"
               >
-                {{ contact.availability_label }} &rarr;
+                {{ contact_module.availability_label }} &rarr;
               </a>
             {% endif %}
 
