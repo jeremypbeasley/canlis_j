@@ -1,12 +1,10 @@
 ---
 title: Family-owned fine dining, overlooking Seattle, since 1950.
-is_alert_shown: false
-intro_video: "/uploads/bgvideo.mp4"
-intro_video_aria_label: Drone video, slowly approaching Canlis peeking over Lake Union
-alert_text: Open December Mondays. Full calendar and NYE tickets available now.
-alert_link: Reserve
-alert_link_url: https://www.exploretock.com/canlis/
-alert_color: "#F0AA48"
+is_alert_shown: true
+alert_text: 'Canlis is closed Jan. 1-4. Happy New Year! '
+alert_link: 
+alert_link_url: 
+alert_color: "#fbe4c5"
 og_title: Canlis Restaurant
 og_photo: "/uploads/kevin1-db615c.jpg"
 og_desc: Family-owned fine dining, overlooking Seattle, since 1950.
