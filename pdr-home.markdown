@@ -3,8 +3,6 @@ title: Private Events
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/"
 packet_link: "/uploads/canlis_privateevents.pdf"
-buyout_title: Some moments deserve the whole house.
-buyout_photo: "/uploads/hero_buyouts.jpg"
 layout: pdr_home
 
 sections:

@@ -34,7 +34,7 @@
             {% endif %}
 
             {% if section.footnote %}
-              <p class="Caption pt6">
+              <p class="pt6">
                 {{ section.footnote }}
               </p>
             {% endif %}
@@ -43,6 +43,22 @@
 
         </section>
 
+      {% when 'image' %}
+
+        <section class="HomeTextSection HomeAlign--{{ section.align | default: 'left' }}">
+
+          <div class="">
+
+            {% if section.photo %}
+              <div class="">
+                <img class="Caption" src="
+                  {{ section.photo }}"
+                </img>
+              </div>
+            {% endif %}
+
+          </div>
+        </section>
 
       {% when 'art_carousel' %}
 
