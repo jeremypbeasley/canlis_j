@@ -14,6 +14,11 @@ course_1:
   desc: pickled pear, porcini and king trumpet mushrooms
 - title: Clam Chowder
   desc: brown butter croutons, geoduck, and caviar
+- title: "—"
+  desc: 
+- title: Canlis Salad
+  desc: The original! If you would like an additional course from our 1950 menu, these
+    are prepared tableside for the entire party. +$20 per person
 course_2:
 - title: Char-Broiled Trout
   desc: creamy yukon potatos, chickpea miso, and lemon
@@ -36,11 +41,6 @@ course_3:
   desc: whipped frozen yogurt, white chocolate, and honey
 - title: Cider-Poached Pear
   desc: drunken caramel, cognac canelé, and maple ice cream
-- title: "—"
-  desc: 
-- title: 'Canlis Salad '
-  desc: The original! If you would like an additional course from our 1950 menu, these
-    are prepared tableside for the entire party. +$20 per person
 plates:
   plate1: "/uploads/4DAA8BA2-DD11-4F26-A8C4-92890345F90C.JPG"
   plate1_aria_label: Cherry dessert with hazelnut crumb and chocolate ganache
