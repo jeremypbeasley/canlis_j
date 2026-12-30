@@ -25,8 +25,8 @@ course_2:
   desc: parmesan flan and cauliflower
 - title: Crispy Whole Duck
   desc: "honey-glazed and dusted in fennel pollen,\nblack trumpet mushroom lentil
-    porridge,\nduck confit, caramelized carrots with winter citrus.      \n\n*serves
-    two* ~ $110"
+    porridge,\nduck confit, caramelized carrots with winter citrus.      \n\nserves
+    two ~ $110"
 course_3:
 - title: Hazelnut Soufflé
   desc: a Canlis classic with melted milk chocolate
