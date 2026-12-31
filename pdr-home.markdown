@@ -4,7 +4,6 @@ date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/"
 packet_link: "/uploads/canlis_privateevents.pdf"
 layout: pdr_home
-
 sections:
 - type: heading
   align: left
@@ -71,5 +70,5 @@ sections:
 - type: rooms
 - type: occasions
 - type: contactus
-
 ---
+

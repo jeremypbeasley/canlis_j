@@ -2,8 +2,8 @@
 title: Family-owned fine dining, overlooking Seattle, since 1950.
 is_alert_shown: true
 alert_text: 'We are closed Jan. 1-4. Happy New Year! '
-alert_link:
-alert_link_url:
+alert_link: 
+alert_link_url: 
 alert_color: "#fbe4c5"
 og_title: Canlis Restaurant
 og_photo: "/uploads/kevin1-db615c.jpg"
@@ -237,3 +237,4 @@ sections:
     blend: normal
 layout: home
 ---
+

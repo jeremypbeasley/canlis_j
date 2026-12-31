@@ -3,8 +3,8 @@ title: Menu
 date: 2016-11-10 10:09:00 -08:00
 og_photo: "/uploads/pork.jpg"
 menu_cost: 185
-menu_description: We serve a six course dinner. We ask that you begin your evening by choosing
-  three of those courses. We'll take care of the rest.
+menu_description: We serve a six course dinner. We ask that you begin your evening
+  by choosing three of those courses. We'll take care of the rest.
 disclaimer: A 20% service charge will be added to your final bill. 100% of this service
   charge is retained by Canlis.
 course_1:
@@ -15,7 +15,7 @@ course_1:
 - title: Clam Chowder
   desc: brown butter croutons, geoduck, and caviar
 - title: "—"
-  desc:
+  desc: 
 - title: Canlis Salad
   desc: The original! If you would like an additional course from our 1950 menu, these
     are prepared tableside for the entire party. +$20 per person
@@ -54,7 +54,7 @@ plates:
 menu_date: "—"
 sections:
 - type: art_carousel
-  desc:
+  desc: 
   speed: 40
   height: 40vw
   images:
@@ -84,3 +84,4 @@ sections:
     blend: multiply
 layout: menu
 ---
+
