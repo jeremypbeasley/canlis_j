@@ -3,29 +3,10 @@ title: Private Events
 date: 2016-11-10 10:10:00 -08:00
 permalink: "/private-events/"
 packet_link: "/uploads/canlis_privateevents.pdf"
-buyout_title: Some moments deserve the whole house.
-buyout_photo: "/uploads/hero_buyouts.jpg"
 layout: pdr_home
-contactus:
-  photo: "/uploads/emma.jpg"
-  photo_alt: Emma Holmgren
-  name: Emma
-  title: Events Director
-  text: 'I’d love to help bring your event to life. Reach out for any reason at all,
-    or say the word and we’ll get started creating something unforgettable.
 
-'
-  email: events@canlis.com
-  phone: '2062989550'
-  tour_url: https://cal.com/canlis-private-events
-  tour_label: Schedule a tour
-  availability_label: See room availability
-photography_credit: 'Photography by Bloom & Wander Co., Kevin Scott, Kimberly Person,
-  Jana Early, and Jeremy P. Beasley
-
-'
 sections:
-- type: text
+- type: heading
   align: left
   text: 'We welcome you with a coast-to-coast reputation for creating unforgettable
     experiences —<i>and a few rooms in a league of their own.</i>
@@ -57,7 +38,7 @@ sections:
     left: 0
     right: "-2vw"
     blend: screen
-- type: text
+- type: heading
   align: left
   text: "“Soaring, airy feeling of a magnificently located midcentury modern home
     whose floor-to-ceiling windows offer panoramas of Lake Union, the Cascade mountains,
@@ -87,5 +68,8 @@ sections:
     left: 0
     right: "-5vw"
     blend: multiply
----
+- type: rooms
+- type: occasions
+- type: contactus
 
+---

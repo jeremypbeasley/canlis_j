@@ -1,320 +1,271 @@
 {% include head.html %}
 
-{{ page.content }}
+<div class="Home2 flex">
 
-{% include pdr/header.html %}
-{% include pdr/photo_feature.html %}
+  {% for section in page.sections %}
 
+    {% case section.type %}
 
-<!-- TEMPLATE: SQUARE, TEXT LEFT -->
+      {% when 'heading' %}
 
-<div class="p5 d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <h1 class="mb6 Display2">{{ page.room_desc }}</h1>
+  <section class="HomeTextSection HomeAlign--{{ section.align | default: 'left' }}">
 
-      <div class="border-top border-grey pt5">
-        <ul>
-          {% for item in page.room_details %}
-            <li class="flex justify-content-space-between">
-              <div>
-                {{ item.title }}
-              </div>
+    <div class="HomeText"{% if section.width %} style="--text-width: {{ section.width }};"{% endif %}>
 
-              <div class="Caption text-align-right">
-                {{ item.value }}
-              </div>
-            </li>
+      {% if section.title %}
+        <div class="pb4 mb4 border-bottom">
+          <span class="Caption">
+
+            {% if section.parent_title and section.parent_path %}
+              <a class="no-underline" href="{{ section.parent_path }}">
+                {{ section.parent_title }}
+              </a>
+              —
+            {% endif %}
+
+            {{ section.title }}
+
+          </span>
+        </div>
+      {% endif %}
+
+      <h1>{{ section.text }}</h1>
+
+      {% if section.links %}
+        <div class="HomeLinks flex pt3">
+          {% for link in section.links %}
+            <a style="width: 100%" class="Caption no-underline" href="{{ link.url }}">
+              {{ link.title }} &rarr;
+            </a>
           {% endfor %}
-        </ul>
-      </div>
-    </div>
-
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_1 }}" />
-    </div>
-  </div>
-</div>
-
-<!-- END TEMPLATE -->
-
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-
-{% if page.photo_grid_3 and page.photo_grid_4 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_2 }}" />
-    </div>
-
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_3 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-
-<!-- TEMPLATE: 2/3 PHOTO -->
-
-{% if page.photo_grid_10 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-8 col-md-offset-2">
-      <img src="{{ page.photo_grid_4 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-
-{% if page.mid_brief %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6 col-md-offset-3">
-      <h2 class="Display2 text-align-center">
-        {{ page.mid_brief | markdownify }}
-      </h2>
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<div class="d-p5 bg-brand-1">
-  <div class="row">
-    <div class="occasion-details-columns column col-xs-12 col-md-6 color-white">
-      <section class="occasion-detail mb2">
-        <h3 class="Display2 mb4">
-          Inside
-        </h3>
-        <div class="">
-          {{ page.inside_desc | markdownify }}
         </div>
-      </section>
-    </div>
-    <div class="occasion-details-columns column col-xs-12 col-md-6 color-white">
-      <section class="occasion-detail mb2">
-        <h3 class="Display2 mb4">
-          Outside
-        </h3>
-        <div class="">
-          {{ page.outside_desc | markdownify }}
-        </div>
-      </section>
-    </div>
-  </div>
-</div>
+      {% endif %}
 
+      {% if section.footnote %}
+        <p class="pt6">
+          {{ section.footnote }}
+        </p>
+      {% endif %}
 
-{% if page.mid_brief %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12">
-      <hr>
-    </div>
-  </div>
-</div>
-{% endif %}
-
-
-<!-- TEMPLATE: CENTERED TEXT -->
-
-{% if page.occasion_brief %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6 col-md-offset-3">
-      <h2 class="Display2 text-align-center">
-        {{ page.occasion_brief }}
-      </h2>
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-
-{% if page.photo_grid_5 and page.photo_grid_6 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_5 }}" />
     </div>
 
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_6 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
+  </section>
+      {% when 'text' %}
 
-<!-- END TEMPLATE -->
+        {% if section.theme == 'dark' %}
+          {% assign bg = 'bg-brand-2' %}
+          {% assign color = 'color-brand-3' %}
+        {% else %}
+          {% assign bg = 'bg-brand-3' %}
+          {% assign color = 'color-brand-1' %}
+        {% endif %}
 
+        <section class="HomeTextSection {{ bg }} {{ color }} HomeAlign--{{ section.align | default: 'left' }}">
 
-<!-- TEMPLATE: FULL WIDTH PHOTO -->
-
-{% if page.photo_grid_7 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-12">
-      <img src="{{ page.photo_grid_7 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
+          <div class="HomeText"{% if section.width %} style="--text-width: {{ section.width }};"{% endif %}>
 
 
 
-<!-- TEMPLATE: DOUBLE SQUARE -->
+                {% if section.title %}
+                  <div class="pb4 mb4 border-bottom">
+                    <span class="Caption {{ color }}">
+                      {{ section.title }}
+                    </span>
+                  </div>
+                {% endif %}
 
-{% if page.photo_grid_8 and page.photo_grid_9 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_8 }}" />
-    </div>
+                <span class="{{ color }}">
+                  {{ section.text }}
+                </span>
 
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_9 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
+                {% if section.links %}
+                  <div class="HomeLinks flex pt3">
+                    {% for link in section.links %}
+                      <a style="width: 100%" class="Caption no-underline {{ color }}" href="{{ link.url }}">
+                        {{ link.title }} &rarr;
+                      </a>
+                    {% endfor %}
+                  </div>
+                {% endif %}
 
-<!-- END TEMPLATE -->
-
-
-
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-
-{% if page.photo_grid_11 and page.photo_grid_12 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_11 }}" />
-    </div>
-
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_12 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
+                {% if section.footnote %}
+                  <p class="pt6 {{ color }}">
+                    {{ section.footnote }}
+                  </p>
+                {% endif %}
 
 
-<!-- TEMPLATE: FULL WIDTH PHOTO -->
 
-{% if page.photo_grid_13 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-12">
-      <img src="{{ page.photo_grid_13 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
+          </div>
 
-<!-- END TEMPLATE -->
+        </section>
 
+      {% when 'image' %}
 
-<!-- TEMPLATE: CENTERED STORY -->
-
-{% if page.occasion_story %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6 col-md-offset-3 text-align-center">
-      {{ page.occasion_story | markdownify }}
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-
-<!-- TEMPLATE: DOUBLE SQUARE -->
-
-{% if page.photo_grid_14 and page.photo_grid_15 %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_14 }}" />
-    </div>
-
-    <div class="column col-xs-12 col-md-6">
-      <img src="{{ page.photo_grid_15 }}" />
-    </div>
-  </div>
-</div>
-{% endif %}
-
-<!-- END TEMPLATE -->
-
-
-<!-- TEMPLATE: OCCASION DETAILS -->
-
-{% if page.occasion_details %}
-<div class="d-p5 bg-brand-2">
-  <div class="row">
-    <h2 class="column col-xs-12 text-align-center mb6 Display2 mt10 color-white">
-      {{ page.occasion_details_title }}
-    </h2>
-
-    <div class="occasion-details-columns column color-white">
-      {% for detail in page.occasion_details %}
-        <section class="occasion-detail mb2">
-          <h3 class="Caption uppercase mb2">
-            {{ detail.title }}
-          </h3>
+        <section class="HomeTextSection HomeAlign--{{ section.align | default: 'left' }}">
 
           <div>
-            {{ detail.desc | markdownify }}
+
+            {% if section.photo %}
+              <div>
+                <img class="Caption" src="{{ section.photo }}">
+              </div>
+            {% endif %}
+
+          </div>
+
+        </section>
+
+      {% when 'art_carousel' %}
+
+        <div class="ArtCarousel"
+          data-speed="{{ section.speed | default: 40 }}"
+          style="--gallery-height: {{ section.height | default: '30vw' }};">
+
+          <div class="ArtCarousel-track">
+            <div class="ArtCarousel-group">
+
+              {% for image in section.images %}
+
+                <img
+                  src="{{ image.image }}"
+                  alt="{{ image.alt | escape }}"
+                  draggable="false"
+                  style="
+                    --image-height: {{ image.height | default: '100%' }};
+                    --image-width: {{ image.width | default: 'auto' }};
+                    --image-left: {{ image.left | default: '0' }};
+                    --image-right: {{ image.right | default: '0' }};
+                    --image-top: {{ image.top | default: '0' }};
+                    --image-blend: {{ image.blend | default: 'normal' }};
+                    --image-opacity: {{ image.opacity | default: 1 }};
+                    --image-z-index: {{ image.z_index | default: 'auto' }};
+                  "
+                >
+
+              {% endfor %}
+
+            </div>
+          </div>
+
+          {% if section.desc %}
+
+            <div class="ArtCarouselDesc m2 d-m5">
+              {{ section.desc }}
+            </div>
+
+          {% endif %}
+
+        </div>
+
+      {% when 'photo_grid' %}
+
+        {% if section.columns == 1 %}
+          <div class="row">
+            {% for image in section.images %}
+              <div class="column col-xs-12">
+                <img
+                  src="{{ image.image }}"
+                  alt="{{ image.alt }}"
+                  class="mb4"
+                >
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if section.columns == 2 %}
+          <div class="row">
+            {% for image in section.images %}
+              <div class="column col-xs-12 col-md-6">
+                <img
+                  src="{{ image.image }}"
+                  alt="{{ image.alt }}"
+                  class="mb4"
+                >
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+      {% when 'start' %}
+
+        <section class="HomeStart flex">
+          <div class="HomeText mb0 pb0">
+            <h1 class="mb0 pb0">{{ section.text }}</h1>
           </div>
         </section>
-      {% endfor %}
-    </div>
-  </div>
+
+      {% when 'contactus' %}
+
+        {% include pdr/contactus.html %}
+
+      {% when 'rooms' %}
+
+        {% include pdr/rooms.html %}
+
+      {% when 'occasions' %}
+
+        {% include pdr/occasions.html %}
+
+    {% endcase %}
+
+  {% endfor %}
+
 </div>
-{% endif %}
-
-<!-- END TEMPLATE -->
 
 
-<!-- TEMPLATE: FLOOR PLAN -->
+<div class="pdr_room_options color-white p3 d-p10 bg-brand-2 pt5">
 
-{% if page.floorplan %}
-<div class="d-p5">
-  <div class="row">
-    <div class="column col-xs-12 col-md-8 col-md-offset-2">
-      <div class="p5 d-pb10 text-align-center">
-        <h2 class="Display2">A look at the floor plan.</h2>
+  <div class="row d-mt10">
+
+    <div class="column col-xs-12 col-md-2">
+      <p class="Caption mb2 mt1 d-mt0">THE GROUNDS</p>
+    </div>
+
+    <div class="column col-xs-12 col-md-10">
+
+      <div class="row flex room-options-row d-mb0 mb0">
+
+        <div class="column col-xs-12 col-md-6 room-card d-pb0 mb0">
+
+          <span class="color-brand-3">
+            Canlis is home to three distinct spaces, each of which can be reserved individually or in combination.
+            <br><br>
+
+            <i>The Dining Room</i> accommodates up to 300 people, two full service bars, three dance floors and an elevated D.J. Ball pits, bonfires, bucking bull sharks, trampoline courts, hot tubs, Dream House™ slide and roller rinks are non-standard. But then, so is every house party we throw.
+            <br><br>
+
+            <i>The Penthouse</i>, originally our grandfather’s residence, is a 1,500-square-foot space with a full-service bar, baby grand piano, and sweeping views of Lake Union and the Cascades. It accommodates up to 100 guests, less if you have a string quartet.
+            <br><br>
+
+            <i>The Executive Room</i> offers 400 square feet of warmth and intimacy, with a fireplace and 10-foot windows overlooking the lake and mountains. It seats up to 24 guests, plus one or two more staring existentially into the distance.
+          </span>
+
+        </div>
+
+        <div class="column col-xs-12 col-md-6 room-card d-pb0 mb0">
+
+          <span class="color-brand-3">
+            <i>The Lot</i>, spanning nearly 10,000 square feet across two terraced levels, one with views of Lake Union, the Lower Lot intimately tucked into the hillside.
+            <br><br>
+
+            During the pandemic, this unlikely stretch of asphalt became a canvas for creativity and hospitality. It’s been central to our most imaginative parties. It features a tiki bar, small sound stage, wood-fired pizza oven and bonfire pit. To many it is just a parking lot, to us, a canvas for some of our vibiest ,most sought after work: A Shake Shack, a luau, a petting zoo, a country western hoedown, a beach party (completely with 60,000 gallon pool), many concerts (one, all in hot tubs) and our recent watch soccer party.
+            <br><br>
+          </span>
+
+        </div>
+
       </div>
 
-      <img src="{{ page.floorplan }}" />
     </div>
+
   </div>
+
 </div>
-{% endif %}
 
-
+{% include pdr/contactus.html %}
 
 <!-- END TEMPLATE -->
-
-
-
-<!-- {% include pdr/rooms.html %} -->
-{% include pdr/contactus.html %}
 
 {% include footer.html %}
