@@ -3,8 +3,8 @@ title: Menu
 date: 2016-11-10 10:09:00 -08:00
 og_photo: "/uploads/pork.jpg"
 menu_cost: 185
-menu_description: We serve a six course dinner. We ask that you begin your evening
-  by choosing three of those courses. We'll take care of the rest.
+menu_description: 'We ask that you begin your evening by choosing three of the following
+  courses. We''ll take care of the rest. '
 disclaimer: A 20% service charge will be added to your final bill. 100% of this service
   charge is retained by Canlis.
 course_1:
